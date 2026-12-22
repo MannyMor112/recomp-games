@@ -250,6 +250,8 @@ footer a{color:var(--muted)}
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg>
                 Download APK (build 4)
               </a>
+              <a class="btn btn-ghost" href="alien-arena-licences.html">Licences &amp; source offer</a>
+              <a class="btn btn-ghost" href="alien-arena-privacy.html">Privacy policy</a>
             </div>
           </div>
           <div class="card-body">
@@ -267,6 +269,7 @@ footer a{color:var(--muted)}
               <li><strong>Offline practice vs bots only.</strong> Online play is not supported in this build (the master server is unreachable by design).</li>
               <li><strong>Verified:</strong> device-run on a Galaxy S23 (Adreno 740, GLES 2 via gl4es); builds 2–4 were confirmed playable (3D, HUD, sound, touch). Build 4 adds the gl4es fixes for the shooting black-square glitch; the owner confirmed it no longer appears.</li>
               <li><strong>Getting hit:</strong> the game's own red pain flash + distortion effect can cover the screen when shot. It also happens on desktop GL — disable it in <em>Game Options → Video → pain distortion fx</em> if you prefer.</li>
+              <li><strong>Google Play build 5 (prepared, pending upload):</strong> a separate release-signed Android App Bundle for the permanent package <code>io.github.mannymor112.alienarena</code> — target API 36, 16 KB page-size libraries, complete game data in an install-time Play Asset Delivery pack, new About &amp; licences screen. It has not been uploaded to Play Console yet.</li>
             </ul>
             <div class="callout"><strong>Heads-up:</strong> 3D rendering is the hardest part of this port and performance varies by phone. If a build misbehaves, open <strong>Log</strong> in the launcher and share the last lines in a GitHub issue.</div>
           </div>
@@ -300,7 +303,7 @@ footer a{color:var(--muted)}
             <li><strong>Device-run:</strong> executed and played by the owner on a physical Galaxy S23 — not just in an emulator or CI.</li>
             <li><strong>Serious Sam II build 16:</strong> confirmed playable on the S23. Frame rate is phone-GPU dependent (about 12.5–17 FPS outdoors and 30 FPS in the cave were measured on build 15 before build 16's buffer and cache optimisations).</li>
             <li><strong>Alien Arena build 4:</strong> device-run on the S23; the owner reported the shooting black-square glitch fixed. The red/black wash when hit is the game's own pain/distortion effect (also seen on desktop GL), not a translation defect.</li>
-            <li>Neither app is on Google Play; updates are new APKs on this page.</li>
+            <li>Serious Sam II is not on Google Play. Alien Arena's Google Play build 5 is prepared but not yet uploaded; sideload build 4 remains the current device-run release on this page.</li>
             <li>This is a spare-time research project, not a commercial product. Expect rough edges.</li>
           </ul>
         </div>
@@ -318,6 +321,7 @@ footer a{color:var(--muted)}
               <tr><td><code>Content_DEU.gro</code></td><td>205,576 B</td><td class="hash">64aa357baed78d34b0042a36f035896ba0a0766ffdba1c41ca6bf1334dd8f09a</td></tr>
               <tr><td><code>Content_ITL.gro</code></td><td>194,990 B</td><td class="hash">2a4aec31801f05a804866d095f3dc20f2e18c74e09e5987b5383fee4fe886398</td></tr>
               <tr><td><code>alien-arena-recomp-build4.apk</code></td><td>942,289,136 B</td><td class="hash">c7d14448f7802adc99e26e9409ac98ca20d7eb94d890b9ad3961c0e8a12e60ba</td></tr>
+              <tr><td><code>aa-source-build5.tar.gz</code></td><td>94,453,588 B</td><td class="hash">a79aac6a6c25b47e2cd91155e6b94fe752ff898e943b0b54dd9ccb166ed42db5</td></tr>
             </tbody>
           </table>
           <p class="small" style="margin:12px 0 0">On a phone you can check with an app such as HashCheck, or on a computer with <code>sha256sum &lt;file&gt;</code>.</p>
@@ -350,7 +354,7 @@ footer a{color:var(--muted)}
       </div>
       <div class="legal">
         <p><strong>Takedown / corrections:</strong> if you are a rights holder and would like a build or file removed or a credit corrected, please <a href="https://github.com/MannyMor112/recomp-games/issues" rel="noopener">open an issue</a> and it will be handled promptly.</p>
-        <p>Builds and download page by <a href="https://github.com/MannyMor112" rel="noopener">MannyMor112</a>. The recompilation pipeline is documented at <a href="https://mannymor112.github.io/arm64-game-port/" rel="noopener">arm64-game-port</a>. Source and build logs are kept in a separate private repository; only the downloadable builds are published here.</p>
+        <p>Builds and download page by <a href="https://github.com/MannyMor112" rel="noopener">MannyMor112</a>. The recompilation pipeline is documented at <a href="https://mannymor112.github.io/arm64-game-port/" rel="noopener">arm64-game-port</a>. Alien Arena's corresponding source, lifted IR and Play project are published in <a href="https://github.com/MannyMor112/alien-arena-recomp" rel="noopener">MannyMor112/alien-arena-recomp</a> and in the <a href="https://github.com/MannyMor112/recomp-games/releases/tag/games-v1" rel="noopener">source archive</a>; see <a href="alien-arena-licences.html">licences &amp; source offer</a> and <a href="alien-arena-privacy.html">privacy policy</a>.</p>
       </div>
     </div>
   </section>
