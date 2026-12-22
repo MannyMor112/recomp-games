@@ -1,2 +1,29 @@
-# recomp-games
-Playable Android builds from the x86-to-ARM64 static recompilation experiment: Serious Sam II (2005 demo) and Alien Arena 7.71.3.
+# Recompiled Games
+
+Playable ARM64 Android builds from the x86-to-ARM64 static recompilation experiment:
+
+- **Serious Sam II** (October 2005 Demo 2) — build 16 APK + required Demo 2 `.gro` files
+- **Alien Arena 7.71.3** — build 4 APK (self-contained with full game data)
+
+**Download page:** <https://mannymor112.github.io/recomp-games/>
+
+**Release assets:** <https://github.com/MannyMor112/recomp-games/releases/tag/games-v1>
+
+## Files
+
+| File | Size | SHA-256 |
+|---|---:|---|
+| `ss2-recomp-build16.apk` | 42,580,323 B | `4ac7a3fb9d5b4d3ce8a0958b5c27f0e3f57cdcfdc286ee137b0ff95b6e3ff323` |
+| `All_PC_Demo.gro` | 338,177,744 B | `6f87531dfb96e563180121518232969dcc67cfd97d1a1a58aae5bbd75f51a073` |
+| `Content_PC_DEMO_FRA.gro` | 18,025,031 B | `ee588caef350ff86f5d274b488439a67cb55ce2de36eed11cbf553d74785d9e3` |
+| `Content_DEU.gro` | 205,576 B | `64aa357baed78d34b0042a36f035896ba0a0766ffdba1c41ca6bf1334dd8f09a` |
+| `Content_ITL.gro` | 194,990 B | `2a4aec31801f05a804866d095f3dc20f2e18c74e09e5987b5383fee4fe886398` |
+| `alien-arena-recomp-build4.apk` | 942,289,136 B | `c7d14448f7802adc99e26e9409ac98ca20d7eb94d890b9ad3961c0e8a12e60ba` |
+
+Requirements: ARM64 Android 10+ (arm64-v8a), sideloaded debug-signed APKs.
+
+## Credits and licences
+
+- **Serious Sam II** © Croteam / 2K Games. October 2005 Demo 2 was published as a free public demo. Fan recompilation; not affiliated with or endorsed by Croteam or 2K Games.
+- **Alien Arena 7.71.3**: engine GPL-2.0-or-later; game data © COR Entertainment, LLC, redistributed as a whole under the `alien-arena-data` licence for use with Alien Arena. Includes data and fonts from Debian packages `alien-arena`, `alien-arena-data`, `fonts-freefont-ttf`, and `fonts-aenigma`. Fan recompilation; not affiliated with or endorsed by COR Entertainment.
+- Rights holders: please open an issue if you want a build removed or a credit corrected.

@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recompiled Games — Serious Sam II &amp; Alien Arena for ARM64 Android</title>
+<meta name="description" content="Download playable ARM64 Android builds of Serious Sam II (2005 Demo 2) and Alien Arena 7.71.3, statically recompiled from their x86 binaries. Free APKs for Android 10+.">
+<meta property="og:title" content="Recompiled Games — Serious Sam II &amp; Alien Arena for ARM64 Android">
+<meta property="og:description" content="Playable ARM64 Android builds of Serious Sam II (2005 Demo 2) and Alien Arena 7.71.3, statically recompiled from x86. Download APKs for Android 10+.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mannymor112.github.io/recomp-games/">
+<meta name="theme-color" content="#0b1012">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230d9488'/%3E%3Cpath d='M9 11h14v4H9zm0 6h14v4H9z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f8f7; --bg-2:#eef1f0; --surface:#ffffff; --surface-2:#f2f5f4;
+  --text:#0d1614; --muted:#4f5f5b; --faint:#7a8985; --border:#dbe2e0;
+  --accent:#0d9488; --accent-2:#0f766e; --accent-soft:rgba(13,148,136,.10);
+  --warn:#b45309; --code-bg:#0f1716; --code-text:#d7e3e0;
+  --shadow:0 1px 2px rgba(0,0,0,.04),0 8px 24px rgba(0,0,0,.06);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0b1012; --bg-2:#0f1618; --surface:#121b1d; --surface-2:#172225;
+    --text:#e6efed; --muted:#9db0ab; --faint:#6e827d; --border:#223035;
+    --accent:#2dd4bf; --accent-2:#5eead4; --accent-soft:rgba(45,212,191,.10);
+    --warn:#fbbf24; --code-bg:#081012; --code-text:#d7e3e0;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+code,.mono{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace}
+:not(pre)>code{font-size:.86em;background:var(--surface-2);border:1px solid var(--border);padding:.1em .38em;border-radius:6px;word-break:break-all}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+@media (max-width:600px){.wrap{padding:0 16px}}
+
+header.nav{position:sticky;top:0;z-index:20;backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);background:color-mix(in srgb,var(--bg) 82%,transparent);border-bottom:1px solid var(--border)}
+.nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--text);letter-spacing:-.01em;white-space:nowrap}
+.brand .logo{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:8px;background:var(--accent);color:#04201c;font:800 13px "JetBrains Mono",monospace}
+.brand:hover{text-decoration:none}
+.nav nav{display:flex;gap:22px;margin-left:auto;font-size:14.5px}
+.nav nav a{color:var(--muted)}
+.nav nav a:hover{color:var(--text);text-decoration:none}
+@media (max-width:820px){.nav nav{display:none}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:600;font-size:15px;padding:11px 18px;border-radius:10px;border:1px solid transparent;cursor:pointer;transition:transform .12s ease,background .12s ease,border-color .12s ease;text-align:center}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.btn-primary{background:var(--accent);color:#04201c}
+.btn-primary:hover{background:var(--accent-2)}
+.btn-ghost{background:var(--surface);color:var(--text);border-color:var(--border)}
+.btn-ghost:hover{border-color:var(--accent)}
+.btn-sm{font-size:13.5px;padding:8px 13px;border-radius:8px}
+.btn svg{width:18px;height:18px;flex:none}
+
+.hero{position:relative;padding:72px 0 52px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-40% -10% auto -10%;height:120%;background:radial-gradient(600px 300px at 75% 30%,var(--accent-soft),transparent 70%),radial-gradient(500px 260px at 10% 10%,var(--accent-soft),transparent 70%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--accent);background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);padding:5px 11px;border-radius:999px;margin-bottom:20px}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+h1{font-size:clamp(34px,5.2vw,56px);line-height:1.06;letter-spacing:-.035em;margin:0 0 18px;font-weight:800;max-width:880px}
+h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{font-size:clamp(16.5px,1.7vw,19px);color:var(--muted);max-width:720px;margin:0 0 24px}
+.hero-note{font-size:13.5px;color:var(--faint);max-width:760px}
+.hero-note strong{color:var(--muted)}
+
+section{padding:56px 0;border-top:1px solid var(--border)}
+@media (max-width:600px){section{padding:44px 0}}
+.sec-head{max-width:760px;margin-bottom:28px}
+.kicker{font:600 12.5px "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin-bottom:10px}
+h2{font-size:clamp(25px,3.2vw,34px);line-height:1.15;letter-spacing:-.025em;margin:0 0 12px;font-weight:750}
+.sec-head p{color:var(--muted);font-size:16.5px;margin:0}
+
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+@media (max-width:880px){.cards{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;box-shadow:var(--shadow);overflow:hidden;min-width:0}
+.card-top{padding:26px 26px 22px;border-bottom:1px solid var(--border);background:linear-gradient(180deg,var(--accent-soft),transparent 70%)}
+@media (max-width:600px){.card-top{padding:22px 18px 18px}.card-body{padding:20px 18px!important}}
+.card-tag{display:inline-flex;align-items:center;gap:7px;font:600 11.5px "JetBrains Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.card h3{margin:0 0 6px;font-size:27px;line-height:1.12;letter-spacing:-.02em;font-weight:750}
+.card .sub{color:var(--muted);font-size:14.5px;margin:0 0 18px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.pill{font-size:12px;font-weight:600;color:var(--muted);background:var(--surface-2);border:1px solid var(--border);padding:4px 9px;border-radius:999px;white-space:nowrap}
+.pill.ok{color:var(--accent);border-color:color-mix(in srgb,var(--accent) 35%,var(--border))}
+.pill.warn{color:var(--warn);border-color:color-mix(in srgb,var(--warn) 35%,var(--border))}
+.dl-row{display:flex;flex-wrap:wrap;gap:10px}
+.card-body{padding:24px 26px 26px}
+.card-body h4{font-size:13px;font-family:"JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--faint);margin:22px 0 10px}
+.card-body h4:first-child{margin-top:0}
+.card-body p{margin:0 0 12px;color:var(--muted);font-size:15px}
+.card-body p:last-child{margin-bottom:0}
+.card-body strong{color:var(--text)}
+ol.steps{margin:0;padding-left:20px;color:var(--muted);font-size:15px}
+ol.steps li{margin:0 0 9px;padding-left:2px}
+ol.steps li:last-child{margin-bottom:0}
+ul.plain{margin:0;padding-left:20px;color:var(--muted);font-size:15px}
+ul.plain li{margin:0 0 7px}
+ul.plain li:last-child{margin-bottom:0}
+.files{display:grid;gap:8px;margin:0 0 4px}
+.file{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--border);border-radius:10px;background:var(--surface-2);font-size:13.5px}
+.file .fname{font-family:"JetBrains Mono",monospace;font-size:12.5px;color:var(--text);overflow-wrap:anywhere;min-width:0;flex:1}
+.file .fsize{color:var(--faint);font-size:12px;white-space:nowrap}
+.file .btn{padding:6px 10px;font-size:12.5px;border-radius:7px}
+.small{font-size:13px;color:var(--faint)}
+.callout{border:1px solid color-mix(in srgb,var(--warn) 35%,var(--border));background:color-mix(in srgb,var(--warn) 8%,var(--surface));border-radius:10px;padding:12px 14px;font-size:14px;color:var(--muted);margin:14px 0 0}
+.callout strong{color:var(--text)}
+
+.notes{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media (max-width:800px){.notes{grid-template-columns:1fr}}
+.note{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:22px}
+.note h3{margin:0 0 10px;font-size:18px;letter-spacing:-.01em}
+.note p,.note li{color:var(--muted);font-size:14.5px}
+.note p{margin:0 0 10px}
+.note p:last-child{margin-bottom:0}
+.note ul{margin:0;padding-left:18px}
+.note li{margin:0 0 7px}
+.note li:last-child{margin-bottom:0}
+.note code{font-size:12px}
+.legal{font-size:13.5px;color:var(--faint);margin-top:18px}
+.legal p{margin:0 0 10px}
+
+details.sums{margin-top:20px;border:1px solid var(--border);border-radius:12px;background:var(--surface);overflow:hidden}
+details.sums summary{cursor:pointer;padding:14px 18px;font-weight:600;font-size:14.5px;color:var(--text);list-style:none}
+details.sums summary::-webkit-details-marker{display:none}
+details.sums summary::before{content:"▸";display:inline-block;margin-right:8px;color:var(--accent);transition:transform .15s ease}
+details.sums[open] summary::before{transform:rotate(90deg)}
+.sums-inner{padding:0 18px 16px;overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:12.5px}
+th,td{text-align:left;padding:8px 10px;border-top:1px solid var(--border);vertical-align:top}
+th{color:var(--faint);font:600 11px "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.06em}
+td.hash{font-family:"JetBrains Mono",monospace;word-break:break-all;color:var(--muted)}
+
+footer{border-top:1px solid var(--border);padding:30px 0 40px;color:var(--faint);font-size:13.5px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between}
+footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/recomp-games/"><span class="logo">R</span> Recompiled Games</a>
+    <nav>
+      <a href="#serious-sam-2">Serious Sam II</a>
+      <a href="#alien-arena">Alien Arena</a>
+      <a href="#install">Install &amp; notes</a>
+      <a href="#licences">Credits &amp; licences</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div class="eyebrow"><span class="dot"></span> x86 → ARM64 static recompilation · Android builds</div>
+      <h1>Classic x86 games, <span class="grad">recompiled for ARM64 Android</span>.</h1>
+      <p class="lede">Download playable Android builds of <strong>Serious Sam II</strong> (October 2005 Demo 2) and <strong>Alien Arena 7.71.3</strong>. The shipped x86 binaries were lifted to ARM64 instructions and paired with a small Android runtime — not an emulator.</p>
+      <p class="hero-note"><strong>Requirements:</strong> an ARM64 (arm64-v8a) phone or tablet running Android 10 or newer. These are unsigned debug APKs for sideloading; you will need to allow installing from your browser or file manager. <strong>No Play Store, no account, no ads.</strong></p>
+    </div>
+  </div>
+
+  <section id="serious-sam-2">
+    <div class="wrap">
+      <div class="cards">
+
+        <article class="card" id="serious-sam-2-card">
+          <div class="card-top">
+            <div class="card-tag">First-person shooter · 2005 demo</div>
+            <h3>Serious Sam II</h3>
+            <p class="sub">October 2005 public Demo 2 — Greendale &amp; Siriusopolis Uptown</p>
+            <div class="meta">
+              <span class="pill ok">Device-run on Galaxy S23</span>
+              <span class="pill">Build 16</span>
+              <span class="pill">Android 10+ · arm64-v8a</span>
+              <span class="pill">APK 42.6 MB + 340 MB data</span>
+            </div>
+            <div class="dl-row">
+              <a class="btn btn-primary" href="https://github.com/MannyMor112/recomp-games/releases/download/games-v1/ss2-recomp-build16.apk">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg>
+                Download APK (build 16)
+              </a>
+            </div>
+          </div>
+          <div class="card-body">
+            <h4>Step 1 — install the app</h4>
+            <p>Download the APK above, open it on your phone, and allow installation from unknown apps when prompted. It is a debug-signed build (Android 10+, arm64).</p>
+
+            <h4>Step 2 — download the four Demo 2 data files</h4>
+            <p>The app is 42.6 MB because the demo data stays separate. Download all four <code>.gro</code> files below (they are the unmodified, publicly released Demo 2 files):</p>
+            <div class="files">
+              <div class="file">
+                <span class="fname">All_PC_Demo.gro</span>
+                <span class="fsize">338.2 MB</span>
+                <a class="btn btn-ghost" href="https://github.com/MannyMor112/recomp-games/releases/download/games-v1/All_PC_Demo.gro">Get</a>
+              </div>
+              <div class="file">
+                <span class="fname">Content_PC_DEMO_FRA.gro</span>
+                <span class="fsize">18.0 MB</span>
+                <a class="btn btn-ghost" href="https://github.com/MannyMor112/recomp-games/releases/download/games-v1/Content_PC_DEMO_FRA.gro">Get</a>
+              </div>
+              <div class="file">
+                <span class="fname">Content_DEU.gro</span>
+                <span class="fsize">205 KB</span>
+                <a class="btn btn-ghost" href="https://github.com/MannyMor112/recomp-games/releases/download/games-v1/Content_DEU.gro">Get</a>
+              </div>
+              <div class="file">
+                <span class="fname">Content_ITL.gro</span>
+                <span class="fsize">195 KB</span>
+                <a class="btn btn-ghost" href="https://github.com/MannyMor112/recomp-games/releases/download/games-v1/Content_ITL.gro">Get</a>
+              </div>
+            </div>
+
+            <h4>Step 3 — load the demo</h4>
+            <ol class="steps">
+              <li>Open <strong>Serious Sam II</strong> and wait for the built-in runtime check to finish.</li>
+              <li>Tap <strong>Open four Demo 2 .gro files</strong> and multi-select all four files together from your Downloads folder. The app verifies their SHA-256 hashes and remembers them for next time.</li>
+              <li>Tap through the menus to start Greendale, then switch <strong>Touch: game</strong>.</li>
+            </ol>
+
+            <h4>Controls &amp; status</h4>
+            <ul class="plain">
+              <li><strong>Touch:</strong> drag in the left third to move; drag elsewhere to look. On-screen buttons: <code>FIRE</code>, <code>ALT</code> (aim while firing), <code>JUMP</code>, <code>USE</code>, <code>WPN</code>.</li>
+              <li><strong>Sound:</strong> 44.1 kHz stereo through Android <code>AudioTrack</code>.</li>
+              <li><strong>Verified:</strong> device-run on a Galaxy S23 (Adreno 740, GLES 3.2 with hardware S3TC); build 16 was confirmed playable by the owner on 2026-12-20. Loading Greendale takes about 69 s on the S23.</li>
+              <li><strong>Android Back</strong> closes the demo process and returns to the log screen.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card" id="alien-arena-card">
+          <div class="card-top">
+            <div class="card-tag">Arena FPS · practice vs bots</div>
+            <h3>Alien Arena 7.71.3</h3>
+            <p class="sub">3D deathmatch against bots — self-contained build with the full data set</p>
+            <div class="meta">
+              <span class="pill ok">Device-run on Galaxy S23</span>
+              <span class="pill">Build 4</span>
+              <span class="pill">Android 10+ · arm64-v8a</span>
+              <span class="pill">APK 942 MB</span>
+            </div>
+            <div class="dl-row">
+              <a class="btn btn-primary" href="https://github.com/MannyMor112/recomp-games/releases/download/games-v1/alien-arena-recomp-build4.apk">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg>
+                Download APK (build 4)
+              </a>
+            </div>
+          </div>
+          <div class="card-body">
+            <h4>Install</h4>
+            <ol class="steps">
+              <li>Make sure you have several GB of free storage: the 942 MB APK contains the full game data (~1.87 GB unpacked) and copies it on first launch.</li>
+              <li>Install the APK (allow installation from unknown apps when prompted).</li>
+              <li>Open <strong>Alien Arena (recomp)</strong>; wait for <em>Checking game data…</em> to finish, then tap <strong>Play</strong>. The launcher also has <strong>Resolution</strong>, <strong>UI size</strong>, <strong>Look speed</strong>, and <strong>Log</strong>.</li>
+            </ol>
+
+            <h4>Controls &amp; status</h4>
+            <ul class="plain">
+              <li><strong>Menus:</strong> tap = click, drag = move the pointer. On-screen <code>ESC</code> / <code>KBD</code> / <code>CON</code> buttons sit on the right edge.</li>
+              <li><strong>In game:</strong> left half of the screen = movement stick, right half = look. Buttons: <code>FIRE</code>, <code>ALT</code> (alt-fire), <code>JUMP</code>, <code>DUCK</code>, <code>WPN</code> (next weapon), <code>ESC</code>, <code>SCORE</code>, <code>KBD</code>. Android Back = Esc.</li>
+              <li><strong>Offline practice vs bots only.</strong> Online play is not supported in this build (the master server is unreachable by design).</li>
+              <li><strong>Verified:</strong> device-run on a Galaxy S23 (Adreno 740, GLES 2 via gl4es); builds 2–3 were confirmed playable (3D, HUD, sound, touch). <strong>Build 4</strong> is the latest build with the gl4es fixes for the shooting black-square glitch and is pending a final device re-check.</li>
+            </ul>
+            <div class="callout"><strong>Heads-up:</strong> 3D rendering is the hardest part of this port and performance varies by phone. If a build misbehaves, open <strong>Log</strong> in the launcher and share the last lines in a GitHub issue.</div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="install">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Before you install</div>
+        <h2>What you need to know</h2>
+        <p>These are experimental static-recompilation builds, not official publisher ports. They are offered as-is for ARM64 Android phones.</p>
+      </div>
+      <div class="notes">
+        <div class="note">
+          <h3>Installing an unsigned debug APK</h3>
+          <ul>
+            <li>Android 10 (API 29) or newer, <strong>arm64-v8a</strong>. 32-bit-only and x86 devices are not supported.</li>
+            <li>Download the APK with your phone's browser, then open it from Downloads.</li>
+            <li>When Android asks, enable <em>Allow from this source</em> for your browser or file manager.</li>
+            <li>The builds are debug-signed. If you already have a differently-signed version installed, uninstall it first.</li>
+            <li>Serious Sam II expects all four <code>.gro</code> files together; if you pick the wrong set the app reports a hash mismatch.</li>
+          </ul>
+        </div>
+        <div class="note">
+          <h3>Status labels — honest edition</h3>
+          <ul>
+            <li><strong>Device-run:</strong> executed and played by the owner on a physical Galaxy S23 — not just in an emulator or CI.</li>
+            <li><strong>Serious Sam II build 16:</strong> confirmed playable on the S23. Frame rate is phone-GPU dependent (about 12.5–17 FPS outdoors and 30 FPS in the cave were measured on build 15 before build 16's buffer and cache optimisations).</li>
+            <li><strong>Alien Arena build 4:</strong> the latest build; the build 4 APK has not yet had a final device play-test (build 3 was the last device-played build).</li>
+            <li>Neither app is on Google Play; updates are new APKs on this page.</li>
+            <li>This is a spare-time research project, not a commercial product. Expect rough edges.</li>
+          </ul>
+        </div>
+      </div>
+
+      <details class="sums">
+        <summary>SHA-256 checksums &amp; file sizes</summary>
+        <div class="sums-inner">
+          <table>
+            <thead><tr><th>File</th><th>Size</th><th>SHA-256</th></tr></thead>
+            <tbody>
+              <tr><td><code>ss2-recomp-build16.apk</code></td><td>42,580,323 B</td><td class="hash">4ac7a3fb9d5b4d3ce8a0958b5c27f0e3f57cdcfdc286ee137b0ff95b6e3ff323</td></tr>
+              <tr><td><code>All_PC_Demo.gro</code></td><td>338,177,744 B</td><td class="hash">6f87531dfb96e563180121518232969dcc67cfd97d1a1a58aae5bbd75f51a073</td></tr>
+              <tr><td><code>Content_PC_DEMO_FRA.gro</code></td><td>18,025,031 B</td><td class="hash">ee588caef350ff86f5d274b488439a67cb55ce2de36eed11cbf553d74785d9e3</td></tr>
+              <tr><td><code>Content_DEU.gro</code></td><td>205,576 B</td><td class="hash">64aa357baed78d34b0042a36f035896ba0a0766ffdba1c41ca6bf1334dd8f09a</td></tr>
+              <tr><td><code>Content_ITL.gro</code></td><td>194,990 B</td><td class="hash">2a4aec31801f05a804866d095f3dc20f2e18c74e09e5987b5383fee4fe886398</td></tr>
+              <tr><td><code>alien-arena-recomp-build4.apk</code></td><td>942,289,136 B</td><td class="hash">c7d14448f7802adc99e26e9409ac98ca20d7eb94d890b9ad3961c0e8a12e60ba</td></tr>
+            </tbody>
+          </table>
+          <p class="small" style="margin:12px 0 0">On a phone you can check with an app such as HashCheck, or on a computer with <code>sha256sum &lt;file&gt;</code>.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section id="licences">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Credits &amp; licences</div>
+        <h2>Game credits and redistribution notes</h2>
+        <p>These builds repackage games made by other people. Please keep the credits with any copy you share.</p>
+      </div>
+      <div class="notes">
+        <div class="note">
+          <h3>Serious Sam II — Croteam / 2K Games</h3>
+          <p><strong>Serious Sam II © Croteam. Published by 2K Games.</strong> The October 2005 Demo 2 was released as a free public demo containing the Greendale and Siriusopolis Uptown levels. The APK contains lifted ARM64 code derived from the demo's <code>Sam2.exe</code> and game DLLs, plus the app's own runtime.</p>
+          <p>The four <code>.gro</code> files are unmodified copies of the demo's data files (sizes and SHA-256 hashes match the demo distribution). This is a fan recompilation project and is not affiliated with or endorsed by Croteam or 2K Games.</p>
+          <p class="small">Original demo reference: <a href="https://archive.org/details/SeriousSam2NewDemo" rel="noopener">archive.org/details/SeriousSam2NewDemo</a>.</p>
+        </div>
+        <div class="note">
+          <h3>Alien Arena 7.71.3 — COR Entertainment</h3>
+          <p><strong>Engine:</strong> Alien Arena 7.71.3, GPL-2.0-or-later (© id Software, Inc. and © COR Entertainment, LLC; Debian source package <code>alien-arena</code>). <strong>Game data:</strong> © COR Entertainment, LLC, redistributed as a whole under the <code>alien-arena-data</code> licence for use with Alien Arena:</p>
+          <p><em>“It is only permissible to distribute the game data (models, maps, textures, sound, etc) as a whole, and with the intention of being used with Alien Arena. It is not permissible to distribute individual portions or items of the game data without express consent from COR Entertainment.”</em></p>
+          <p><strong>Credits:</strong> Design: John Diamond with input from the community; Programming: John Diamond, Victor Luchits, Shane Bayer, Jan Rafaj, Tony Jackson, Kyle Hunter; Models and skins: John Diamond, Alex Perez, Shawn Keeth; Maps, textures, sounds: John Diamond and contributors; Music: John Diamond, WhiteLipper, Wooden Productions and SoundRangers; Linux port: Shane Bayer; Debian packaging: Andres Mejia and Michael Gilbert. Fonts come from Debian's <code>fonts-freefont-ttf</code> and <code>fonts-aenigma</code> packages.</p>
+          <p class="small">This is a fan recompilation project and is not affiliated with or endorsed by COR Entertainment, LLC.</p>
+        </div>
+      </div>
+      <div class="legal">
+        <p><strong>Takedown / corrections:</strong> if you are a rights holder and would like a build or file removed or a credit corrected, please <a href="https://github.com/MannyMor112/recomp-games/issues" rel="noopener">open an issue</a> and it will be handled promptly.</p>
+        <p>Builds and download page by <a href="https://github.com/MannyMor112" rel="noopener">MannyMor112</a>. The recompilation pipeline is documented at <a href="https://mannymor112.github.io/arm64-game-port/" rel="noopener">arm64-game-port</a>. Source and build logs are kept in a separate private repository; only the downloadable builds are published here.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Recompiled Games · Android ARM64 builds · December 2026</span>
+    <span><a href="https://github.com/MannyMor112/recomp-games/releases/tag/games-v1" rel="noopener">Release page &amp; checksums</a> · <a href="https://github.com/MannyMor112/recomp-games/issues" rel="noopener">Report an issue</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
