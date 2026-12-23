@@ -4,7 +4,7 @@ Playable ARM64 Android builds from the x86-to-ARM64 static recompilation experim
 
 - **Serious Sam II** (October 2005 Demo 2) — build 16 APK + required Demo 2 `.gro` files
 - **Alien Arena 7.71.3** — build 4 APK (self-contained with full game data)
-- **The Colonists 1.9.25** — port finished, played on a Galaxy S23; paid game, so [status and store links](https://mannymor112.github.io/recomp-games/#the-colonists) only, no app download
+- **The Colonists 1.9.25** — build 8 APK (self-contained with the full game data; commercial game)
 
 **Download page:** <https://mannymor112.github.io/recomp-games/#downloads>
 
@@ -20,6 +20,7 @@ Playable ARM64 Android builds from the x86-to-ARM64 static recompilation experim
 | `Content_DEU.gro` | 205,576 B | `64aa357baed78d34b0042a36f035896ba0a0766ffdba1c41ca6bf1334dd8f09a` |
 | `Content_ITL.gro` | 194,990 B | `2a4aec31801f05a804866d095f3dc20f2e18c74e09e5987b5383fee4fe886398` |
 | `alien-arena-recomp-build4.apk` | 942,289,136 B | `c7d14448f7802adc99e26e9409ac98ca20d7eb94d890b9ad3961c0e8a12e60ba` |
+| `colonists-recomp-build8.apk` | 726,070,369 B | `e509445905d5c2cf2d43765ce813c9b001e8b812061ff308531aa333e90f7db2` |
 
 Requirements: ARM64 Android 10+ (arm64-v8a), sideloaded debug-signed APKs.
 
@@ -27,4 +28,5 @@ Requirements: ARM64 Android 10+ (arm64-v8a), sideloaded debug-signed APKs.
 
 - **Serious Sam II** © Croteam / 2K Games. October 2005 Demo 2 was published as a free public demo. Fan recompilation; not affiliated with or endorsed by Croteam or 2K Games.
 - **Alien Arena 7.71.3**: engine GPL-2.0-or-later; game data © COR Entertainment, LLC, redistributed as a whole under the `alien-arena-data` licence for use with Alien Arena. Includes data and fonts from Debian packages `alien-arena`, `alien-arena-data`, `fonts-freefont-ttf`, and `fonts-aenigma`. Fan recompilation; not affiliated with or endorsed by COR Entertainment.
+- **The Colonists 1.9.25**: belongs to its developer and publisher. The build 8 APK contains the game's own files; unofficial fan build, not affiliated with or endorsed by them.
 - Rights holders: please open an issue if you want a build removed or a credit corrected.
