@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Recompiled Games — Serious Sam II, Alien Arena &amp; The Colonists for ARM64 Android</title>
-<meta name="description" content="Download playable ARM64 Android builds of Serious Sam II (2005 Demo 2), Alien Arena 7.71.3 and The Colonists 1.9.25, statically recompiled from their x86 binaries. APKs for Android 10+.">
-<meta property="og:title" content="Recompiled Games — Serious Sam II, Alien Arena &amp; The Colonists for ARM64 Android">
-<meta property="og:description" content="Playable ARM64 Android builds of Serious Sam II (2005 Demo 2), Alien Arena 7.71.3 and The Colonists 1.9.25, statically recompiled from x86. Download APKs for Android 10+.">
+<title>Recompiled Games — Serious Sam II, Alien Arena, The Colonists &amp; Digimon Rumble Arena Remake for Android</title>
+<meta name="description" content="Download playable Android builds of Serious Sam II (2005 Demo 2), Alien Arena 7.71.3, The Colonists 1.9.25 and Project Digimon Rumble Arena Remake v1.17, ported from their PC versions.">
+<meta property="og:title" content="Recompiled Games — Serious Sam II, Alien Arena, The Colonists &amp; Digimon Rumble Arena Remake for Android">
+<meta property="og:description" content="Playable Android builds of Serious Sam II (2005 Demo 2), Alien Arena 7.71.3, The Colonists 1.9.25 and Project Digimon Rumble Arena Remake v1.17, ported from their PC versions.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mannymor112.github.io/recomp-games/">
 <meta name="theme-color" content="#0b1012">
@@ -162,6 +162,7 @@ footer a{color:var(--muted)}
       <a href="#serious-sam-2-card">Serious Sam II</a>
       <a href="#alien-arena-card">Alien Arena</a>
       <a href="#the-colonists">The Colonists</a>
+      <a href="#digimon-rumble-arena">Digimon</a>
       <a href="#install">Install help</a>
       <a href="#licences">Credits</a>
     </nav>
@@ -173,9 +174,9 @@ footer a{color:var(--muted)}
     <div class="wrap">
       <div class="eyebrow"><span class="dot"></span> x86 → ARM64 static recompilation · Android builds</div>
       <h1>Classic x86 games, <span class="grad">recompiled for ARM64 Android</span>.</h1>
-      <p class="lede">Download playable Android builds of <strong>Serious Sam II</strong> (October 2005 Demo 2), <strong>Alien Arena 7.71.3</strong> and <strong>The Colonists 1.9.25</strong>. The shipped x86 binaries were lifted to ARM64 instructions and paired with a small Android runtime — not an emulator.</p>
+      <p class="lede">Download playable Android builds of <strong>Serious Sam II</strong> (October 2005 Demo 2), <strong>Alien Arena 7.71.3</strong>, <strong>The Colonists 1.9.25</strong> and <strong>Project Digimon Rumble Arena Remake v1.17</strong>. The first three were lifted from x86 to ARM64 instructions; the fourth runs its own game code on Unity's Android player. None of them uses an emulator.</p>
       <p><a class="btn btn-primary" href="#downloads"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg>Go to downloads</a></p>
-      <p class="hero-note"><strong>Requirements:</strong> an ARM64 (arm64-v8a) phone or tablet running Android 10 or newer. These are unsigned debug APKs for sideloading; you will need to allow installing from your browser or file manager. <strong>No Play Store, no account, no ads.</strong></p>
+      <p class="hero-note"><strong>Requirements:</strong> an ARM64 (arm64-v8a) phone or tablet running Android 10 or newer. Digimon Rumble Arena also needs a phone that still runs 32-bit apps. These are unsigned debug APKs for sideloading; you will need to allow installing from your browser or file manager. <strong>No Play Store, no account, no ads.</strong></p>
     </div>
   </div>
 
@@ -198,6 +199,10 @@ footer a{color:var(--muted)}
         <div class="dl-item">
           <div class="info"><h3>The Colonists 1.9.25</h3><p>Build 8 · app 726 MB, includes the full paid game</p></div>
           <div class="dl-row"><a class="btn btn-primary btn-sm" href="https://github.com/MannyMor112/recomp-games/releases/download/games-v1/colonists-recomp-build8.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg>Download app</a><a class="btn btn-ghost btn-sm" href="#the-colonists">Setup &amp; where to buy</a></div>
+        </div>
+        <div class="dl-item">
+          <div class="info"><h3>Digimon Rumble Arena Remake v1.17</h3><p>Fan-made game · build 6 · app 55 MB, downloads 3.2 GB of game data on first start</p></div>
+          <div class="dl-row"><a class="btn btn-primary btn-sm" href="https://github.com/MannyMor112/recomp-games/releases/download/digimon-v1.17-build1/project-digimon-v1.17-android-build6.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg>Download app</a><a class="btn btn-ghost btn-sm" href="#digimon-rumble-arena">Setup &amp; controls</a></div>
         </div>
       </div>
     </div>
@@ -347,6 +352,48 @@ footer a{color:var(--muted)}
           </div>
         </article>
 
+        <article class="card" id="digimon-rumble-arena" style="grid-column:1/-1">
+          <div class="card-top">
+            <div class="card-tag">3D arena fighter · fan-made</div>
+            <h3>Project Digimon Rumble Arena Remake v1.17</h3>
+            <p class="sub">Fan-made remake for PC, now on Android with touch controls</p>
+            <div class="meta">
+              <span class="pill ok">Device-run on Galaxy S23</span>
+              <span class="pill">Build 6</span>
+              <span class="pill warn">Needs 32-bit app support</span>
+              <span class="pill">APK 55 MB + 3.2 GB download</span>
+            </div>
+            <div class="dl-row">
+              <a class="btn btn-primary" href="https://github.com/MannyMor112/recomp-games/releases/download/digimon-v1.17-build1/project-digimon-v1.17-android-build6.apk">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg>
+                Download APK (build 6)
+              </a>
+              <a class="btn btn-ghost" href="https://github.com/MannyMor112/arm64-game-port/blob/main/runs/digimon-rumble-arena/PROJECT_STATE.md" rel="noopener">Port record</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <h4>Install</h4>
+            <ol class="steps">
+              <li>Install the APK (allow installation from unknown apps when prompted).</li>
+              <li>Open the app on Wi-Fi with at least 4 GB free. It downloads 3.2 GB of game data and checks it. If the download stops, it continues where it left off.</li>
+              <li>To update, install the new APK over the old one. Do not uninstall first, or the game data has to be downloaded again.</li>
+            </ol>
+            <h4>Controls</h4>
+            <ul class="plain">
+              <li><strong>Menus:</strong> arrows on the left, <code>OK</code> to confirm, <code>BACK</code> to go back.</li>
+              <li><strong>Fights:</strong> joystick on the left; <code>ATK</code> attack, <code>SPC</code> special, <code>JMP</code> jump, <code>GRD</code> guard, <code>GRAB</code> grab, <code>EVO</code> evolve.</li>
+              <li><strong>Two players on one phone:</strong> VS PLAYER waits for the second player. Tap <code>1P</code> to switch the buttons to player 2.</li>
+              <li><strong>Log:</strong> the <code>LOG</code> button or the Android back gesture opens a menu to copy or share the log, or to quit.</li>
+            </ul>
+            <h4>Status</h4>
+            <ul class="plain">
+              <li><strong>Played on a Galaxy S23:</strong> menus and fights; the owner reported that build 6 works great. The frame rate has not been measured, and not every stage was tried on the phone.</li>
+              <li><strong>Phones without 32-bit support</strong> (some newer models) cannot install it.</li>
+              <li><strong>Lower resolution than on PC:</strong> stage and character textures, portraits and loading pictures.</li>
+            </ul>
+          </div>
+        </article>
+
       </div>
       <a class="back" href="#downloads">↑ Back to downloads</a>
     </div>
@@ -357,13 +404,14 @@ footer a{color:var(--muted)}
       <div class="sec-head">
         <div class="kicker">Before you install</div>
         <h2>What you need to know</h2>
-        <p>These are experimental static-recompilation builds, not official publisher ports. They are offered as-is for ARM64 Android phones.</p>
+        <p>These are experimental fan builds, not official publisher ports. They are offered as-is for ARM64 Android phones.</p>
       </div>
       <div class="notes">
         <div class="note">
           <h3>Installing an unsigned debug APK</h3>
           <ul>
             <li>Android 10 (API 29) or newer, <strong>arm64-v8a</strong>. 32-bit-only and x86 devices are not supported.</li>
+            <li>Digimon Rumble Arena is a 32-bit app (Android 7 or newer). If Android says the app is not compatible, the phone no longer runs 32-bit apps.</li>
             <li>Download the APK with your phone's browser, then open it from Downloads.</li>
             <li>When Android asks, enable <em>Allow from this source</em> for your browser or file manager.</li>
             <li>The builds are debug-signed. If you already have a differently-signed version installed, uninstall it first.</li>
@@ -378,6 +426,7 @@ footer a{color:var(--muted)}
             <li><strong>Serious Sam II build 16:</strong> confirmed playable on the S23. Frame rate is phone-GPU dependent (about 12.5–17 FPS outdoors and 30 FPS in the cave were measured on build 15 before build 16's buffer and cache optimisations).</li>
             <li><strong>Alien Arena build 4:</strong> device-run on the S23; the owner reported the shooting black-square glitch fixed. The red/black wash when hit is the game's own pain/distortion effect (also seen on desktop GL), not a translation defect.</li>
             <li><strong>The Colonists build 8:</strong> device-run on the S23; the owner reported the touch controls worked well and the campaign tutorial played. Frame rate has not been measured yet; trains and the map editor were not tried by touch.</li>
+            <li><strong>Digimon Rumble Arena Remake build 6:</strong> device-run on the S23; the owner played menus and fights. Frame rate has not been measured yet.</li>
             <li>Serious Sam II is not on Google Play. Alien Arena's Google Play build 5 is prepared but not yet uploaded; sideload build 4 remains the current device-run release on this page.</li>
             <li>This is a spare-time research project, not a commercial product. Expect rough edges.</li>
           </ul>
@@ -398,6 +447,7 @@ footer a{color:var(--muted)}
               <tr><td><code>alien-arena-recomp-build4.apk</code></td><td>942,289,136 B</td><td class="hash">c7d14448f7802adc99e26e9409ac98ca20d7eb94d890b9ad3961c0e8a12e60ba</td></tr>
               <tr><td><code>aa-source-build5.tar.gz</code></td><td>94,453,588 B</td><td class="hash">a79aac6a6c25b47e2cd91155e6b94fe752ff898e943b0b54dd9ccb166ed42db5</td></tr>
               <tr><td><code>colonists-recomp-build8.apk</code></td><td>726,070,369 B</td><td class="hash">e509445905d5c2cf2d43765ce813c9b001e8b812061ff308531aa333e90f7db2</td></tr>
+              <tr><td><code>project-digimon-v1.17-android-build6.apk</code></td><td>54,728,142 B</td><td class="hash">131fe31abaed52e039daa71c3641d4f2d1a888d72628746d96113126ab6b1c7d</td></tr>
             </tbody>
           </table>
           <p class="small" style="margin:12px 0 0">On a phone you can check with an app such as HashCheck, or on a computer with <code>sha256sum &lt;file&gt;</code>.</p>
@@ -429,6 +479,7 @@ footer a{color:var(--muted)}
         </div>
       </div>
       <p class="legal"><strong>The Colonists</strong> belongs to its developer and publisher. This is an unofficial fan build, not affiliated with or endorsed by them. The build 8 APK contains the game's own files; if you are a rights holder and want it removed, please open an issue.</p>
+      <p class="legal"><strong>Project Digimon Rumble Arena Remake v1.17</strong> is a fan-made PC game by Draco74. Digimon and Digimon Rumble Arena belong to their rights holders, including Bandai. This Android build is unofficial and not affiliated with or endorsed by any of them. The app downloads the game's own files, converted for phones.</p>
       <div class="legal">
         <p><strong>Takedown / corrections:</strong> if you are a rights holder and would like a build or file removed or a credit corrected, please <a href="https://github.com/MannyMor112/recomp-games/issues" rel="noopener">open an issue</a> and it will be handled promptly.</p>
         <p>Builds and download page by <a href="https://github.com/MannyMor112" rel="noopener">MannyMor112</a>. The recompilation pipeline is documented at <a href="https://mannymor112.github.io/arm64-game-port/" rel="noopener">arm64-game-port</a>. Alien Arena's corresponding source, lifted IR and Play project are published in <a href="https://github.com/MannyMor112/alien-arena-recomp" rel="noopener">MannyMor112/alien-arena-recomp</a> and in the <a href="https://github.com/MannyMor112/recomp-games/releases/tag/games-v1" rel="noopener">source archive</a>; see <a href="alien-arena-licences.html">licences &amp; source offer</a> and <a href="alien-arena-privacy.html">privacy policy</a>.</p>
@@ -440,7 +491,7 @@ footer a{color:var(--muted)}
 <footer>
   <div class="wrap">
     <span>Recompiled Games · Android ARM64 builds · December 2026</span>
-    <span><a href="https://github.com/MannyMor112/recomp-games/releases/tag/games-v1" rel="noopener">Release page &amp; checksums</a> · <a href="https://github.com/MannyMor112/recomp-games/issues" rel="noopener">Report an issue</a></span>
+    <span><a href="https://github.com/MannyMor112/recomp-games/releases" rel="noopener">Release pages &amp; checksums</a> · <a href="https://github.com/MannyMor112/recomp-games/issues" rel="noopener">Report an issue</a></span>
   </div>
 </footer>
 
