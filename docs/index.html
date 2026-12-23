@@ -189,8 +189,8 @@ footer a{color:var(--muted)}
       </div>
       <div class="dl-list">
         <div class="dl-item">
-          <div class="info"><h3>Serious Sam II</h3><p>2005 Demo 2 · build 16 · app 43 MB, plus four data files (357 MB)</p></div>
-          <div class="dl-row"><a class="btn btn-primary btn-sm" href="https://github.com/MannyMor112/recomp-games/releases/download/games-v1/ss2-recomp-build16.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg>Download app</a><a class="btn btn-ghost btn-sm" href="#serious-sam-2-card">Data files &amp; setup</a></div>
+          <div class="info"><h3>Serious Sam II</h3><p>2005 Demo 2 · build 17 · app 42.6 MB (downloads 357 MB demo data automatically in the background)</p></div>
+          <div class="dl-row"><a class="btn btn-primary btn-sm" href="https://github.com/MannyMor112/recomp-games/releases/download/games-v1/ss2-recomp-build17.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg>Download app</a><a class="btn btn-ghost btn-sm" href="#serious-sam-2-card">Setup &amp; controls</a></div>
         </div>
         <div class="dl-item">
           <div class="info"><h3>Alien Arena 7.71.3</h3><p>Build 4 · app 942 MB, everything included</p></div>
@@ -219,14 +219,14 @@ footer a{color:var(--muted)}
             <p class="sub">October 2005 public Demo 2 — Greendale &amp; Siriusopolis Uptown</p>
             <div class="meta">
               <span class="pill ok">Device-run on Galaxy S23</span>
-              <span class="pill">Build 16</span>
+              <span class="pill">Build 17</span>
               <span class="pill">Android 10+ · arm64-v8a</span>
-              <span class="pill">APK 42.6 MB + 357 MB data</span>
+              <span class="pill">APK 42.6 MB · auto-downloads 357 MB data</span>
             </div>
             <div class="dl-row">
-              <a class="btn btn-primary" href="https://github.com/MannyMor112/recomp-games/releases/download/games-v1/ss2-recomp-build16.apk">
+              <a class="btn btn-primary" href="https://github.com/MannyMor112/recomp-games/releases/download/games-v1/ss2-recomp-build17.apk">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg>
-                Download APK (build 16)
+                Download APK (build 17)
               </a>
             </div>
           </div>
@@ -234,43 +234,47 @@ footer a{color:var(--muted)}
             <h4>Step 1 — install the app</h4>
             <p>Download the APK above, open it on your phone, and allow installation from unknown apps when prompted. It is a debug-signed build (Android 10+, arm64).</p>
 
-            <h4>Step 2 — download the four Demo 2 data files</h4>
-            <p>The app is 42.6 MB because the demo data stays separate. Download all four <code>.gro</code> files below (they are the unmodified, publicly released Demo 2 files):</p>
-            <div class="files">
-              <div class="file">
-                <span class="fname">All_PC_Demo.gro</span>
-                <span class="fsize">338.2 MB</span>
-                <a class="btn btn-ghost" href="https://github.com/MannyMor112/recomp-games/releases/download/games-v1/All_PC_Demo.gro">Get</a>
-              </div>
-              <div class="file">
-                <span class="fname">Content_PC_DEMO_FRA.gro</span>
-                <span class="fsize">18.0 MB</span>
-                <a class="btn btn-ghost" href="https://github.com/MannyMor112/recomp-games/releases/download/games-v1/Content_PC_DEMO_FRA.gro">Get</a>
-              </div>
-              <div class="file">
-                <span class="fname">Content_DEU.gro</span>
-                <span class="fsize">205 KB</span>
-                <a class="btn btn-ghost" href="https://github.com/MannyMor112/recomp-games/releases/download/games-v1/Content_DEU.gro">Get</a>
-              </div>
-              <div class="file">
-                <span class="fname">Content_ITL.gro</span>
-                <span class="fsize">195 KB</span>
-                <a class="btn btn-ghost" href="https://github.com/MannyMor112/recomp-games/releases/download/games-v1/Content_ITL.gro">Get</a>
-              </div>
-            </div>
-
-            <h4>Step 3 — load the demo</h4>
+            <h4>Step 2 — open &amp; let it fetch the Demo 2 data</h4>
             <ol class="steps">
-              <li>Open <strong>Serious Sam II</strong> and wait for the built-in runtime check to finish.</li>
-              <li>Tap <strong>Open four Demo 2 .gro files</strong> and multi-select all four files together from your Downloads folder. The app verifies their SHA-256 hashes and remembers them for next time.</li>
-              <li>Tap through the menus to start Greendale, then switch <strong>Touch: game</strong>.</li>
+              <li>Open <strong>Serious Sam II</strong>. On first launch it automatically downloads the four unmodified October 2005 Demo 2 <code>.gro</code> files (357 MB total) in the background with a progress notification and HTTP resume support — you can switch apps or lock the screen while it finishes.</li>
+              <li>Once all four files pass SHA-256 verification, the game launches automatically (later runs reuse the saved files immediately).</li>
+              <li>Tap through the menus to start Greendale, then tap <strong>Mode: Menu</strong> in the top-right to switch to <strong>Mode: Game</strong>.</li>
             </ol>
+
+            <details class="sums" style="margin:14px 0 0">
+              <summary>Manual / offline data files (optional)</summary>
+              <div class="sums-inner">
+                <p class="small" style="margin:0 0 10px">You do not need to download these manually unless you are offline. If you do, tap <strong>Open 4 Demo .gro files</strong> inside the app and select all four together:</p>
+                <div class="files">
+                  <div class="file">
+                    <span class="fname">All_PC_Demo.gro</span>
+                    <span class="fsize">338.2 MB</span>
+                    <a class="btn btn-ghost" href="https://github.com/MannyMor112/recomp-games/releases/download/games-v1/All_PC_Demo.gro">Get</a>
+                  </div>
+                  <div class="file">
+                    <span class="fname">Content_PC_DEMO_FRA.gro</span>
+                    <span class="fsize">18.0 MB</span>
+                    <a class="btn btn-ghost" href="https://github.com/MannyMor112/recomp-games/releases/download/games-v1/Content_PC_DEMO_FRA.gro">Get</a>
+                  </div>
+                  <div class="file">
+                    <span class="fname">Content_DEU.gro</span>
+                    <span class="fsize">205 KB</span>
+                    <a class="btn btn-ghost" href="https://github.com/MannyMor112/recomp-games/releases/download/games-v1/Content_DEU.gro">Get</a>
+                  </div>
+                  <div class="file">
+                    <span class="fname">Content_ITL.gro</span>
+                    <span class="fsize">195 KB</span>
+                    <a class="btn btn-ghost" href="https://github.com/MannyMor112/recomp-games/releases/download/games-v1/Content_ITL.gro">Get</a>
+                  </div>
+                </div>
+              </div>
+            </details>
 
             <h4>Controls &amp; status</h4>
             <ul class="plain">
-              <li><strong>Touch:</strong> drag in the left third to move; drag elsewhere to look. On-screen buttons: <code>FIRE</code>, <code>ALT</code> (aim while firing), <code>JUMP</code>, <code>USE</code>, <code>WPN</code>.</li>
+              <li><strong>Touch:</strong> floating left thumbstick (left half of screen) to move; drag right half to look. On-screen buttons: <code>FIRE</code>, <code>ALT</code> (aim while firing), <code>JUMP</code>, <code>USE</code>, <code>WPN</code>.</li>
               <li><strong>Sound:</strong> 44.1 kHz stereo through Android <code>AudioTrack</code>.</li>
-              <li><strong>Verified:</strong> device-run on a Galaxy S23 (Adreno 740, GLES 3.2 with hardware S3TC); build 16 was confirmed playable by the owner on 2026-12-20. Loading Greendale takes about 69 s on the S23.</li>
+              <li><strong>Verified:</strong> device-run on a Galaxy S23 (Adreno 740, GLES 3.2 with hardware S3TC); build 16 was confirmed playable by the owner on 2026-12-20, and build 17 adds automatic background data download on top of the same verified binary. Loading Greendale takes about 69 s on the S23.</li>
               <li><strong>Android Back</strong> closes the demo process and returns to the log screen.</li>
             </ul>
           </div>
@@ -439,7 +443,7 @@ footer a{color:var(--muted)}
           <table>
             <thead><tr><th>File</th><th>Size</th><th>SHA-256</th></tr></thead>
             <tbody>
-              <tr><td><code>ss2-recomp-build16.apk</code></td><td>42,580,323 B</td><td class="hash">4ac7a3fb9d5b4d3ce8a0958b5c27f0e3f57cdcfdc286ee137b0ff95b6e3ff323</td></tr>
+              <tr><td><code>ss2-recomp-build17.apk</code></td><td>42,584,419 B</td><td class="hash">f781d10a25cb7b5e21fde70c1b509baf00b3b3530e21b101697316f35593a029</td></tr>
               <tr><td><code>All_PC_Demo.gro</code></td><td>338,177,744 B</td><td class="hash">6f87531dfb96e563180121518232969dcc67cfd97d1a1a58aae5bbd75f51a073</td></tr>
               <tr><td><code>Content_PC_DEMO_FRA.gro</code></td><td>18,025,031 B</td><td class="hash">ee588caef350ff86f5d274b488439a67cb55ce2de36eed11cbf553d74785d9e3</td></tr>
               <tr><td><code>Content_DEU.gro</code></td><td>205,576 B</td><td class="hash">64aa357baed78d34b0042a36f035896ba0a0766ffdba1c41ca6bf1334dd8f09a</td></tr>
