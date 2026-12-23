@@ -49,7 +49,17 @@ header.nav{position:sticky;top:0;z-index:20;backdrop-filter:saturate(1.4) blur(1
 .nav nav{display:flex;gap:22px;margin-left:auto;font-size:14.5px}
 .nav nav a{color:var(--muted)}
 .nav nav a:hover{color:var(--text);text-decoration:none}
-@media (max-width:820px){.nav nav{display:none}}
+.nav nav a.on{color:var(--accent);font-weight:600}
+@media (max-width:820px){.nav .wrap{flex-wrap:wrap;height:auto;gap:4px 18px;padding-top:12px;padding-bottom:10px}.nav nav{margin:0;width:100%;overflow-x:auto;white-space:nowrap;gap:20px;padding:6px 0}}
+[id]{scroll-margin-top:76px}
+@media (max-width:820px){[id]{scroll-margin-top:104px}}
+.dl-list{display:grid;gap:12px}
+.dl-item{display:flex;align-items:center;gap:18px;flex-wrap:wrap;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:18px 20px;box-shadow:var(--shadow)}
+.dl-item .info{flex:1 1 300px;min-width:0}
+.dl-item h3{margin:0 0 3px;font-size:19px;letter-spacing:-.01em}
+.dl-item p{margin:0;color:var(--muted);font-size:14.5px}
+.dl-item .dl-row{flex:0 1 auto}
+.back{display:inline-block;margin-top:20px;font-size:14px;font-weight:600}
 
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:600;font-size:15px;padding:11px 18px;border-radius:10px;border:1px solid transparent;cursor:pointer;transition:transform .12s ease,background .12s ease,border-color .12s ease;text-align:center}
 .btn:hover{text-decoration:none;transform:translateY(-1px)}
@@ -147,11 +157,13 @@ footer a{color:var(--muted)}
 <header class="nav">
   <div class="wrap">
     <a class="brand" href="/recomp-games/"><span class="logo">R</span> Recompiled Games</a>
-    <nav>
-      <a href="#serious-sam-2">Serious Sam II</a>
-      <a href="#alien-arena">Alien Arena</a>
-      <a href="#install">Install &amp; notes</a>
-      <a href="#licences">Credits &amp; licences</a>
+    <nav aria-label="Page sections">
+      <a class="on" href="#downloads">Downloads</a>
+      <a href="#serious-sam-2-card">Serious Sam II</a>
+      <a href="#alien-arena-card">Alien Arena</a>
+      <a href="#the-colonists">The Colonists</a>
+      <a href="#install">Install help</a>
+      <a href="#licences">Credits</a>
     </nav>
   </div>
 </header>
@@ -162,9 +174,34 @@ footer a{color:var(--muted)}
       <div class="eyebrow"><span class="dot"></span> x86 → ARM64 static recompilation · Android builds</div>
       <h1>Classic x86 games, <span class="grad">recompiled for ARM64 Android</span>.</h1>
       <p class="lede">Download playable Android builds of <strong>Serious Sam II</strong> (October 2005 Demo 2) and <strong>Alien Arena 7.71.3</strong>. The shipped x86 binaries were lifted to ARM64 instructions and paired with a small Android runtime — not an emulator.</p>
+      <p><a class="btn btn-primary" href="#downloads"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg>Go to downloads</a></p>
       <p class="hero-note"><strong>Requirements:</strong> an ARM64 (arm64-v8a) phone or tablet running Android 10 or newer. These are unsigned debug APKs for sideloading; you will need to allow installing from your browser or file manager. <strong>No Play Store, no account, no ads.</strong></p>
     </div>
   </div>
+
+  <section id="downloads">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Downloads</div>
+        <h2>Pick a game</h2>
+        <p>Each game has its own setup steps further down.</p>
+      </div>
+      <div class="dl-list">
+        <div class="dl-item">
+          <div class="info"><h3>Serious Sam II</h3><p>2005 Demo 2 · build 16 · app 43 MB, plus four data files (357 MB)</p></div>
+          <div class="dl-row"><a class="btn btn-primary btn-sm" href="https://github.com/MannyMor112/recomp-games/releases/download/games-v1/ss2-recomp-build16.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg>Download app</a><a class="btn btn-ghost btn-sm" href="#serious-sam-2-card">Data files &amp; setup</a></div>
+        </div>
+        <div class="dl-item">
+          <div class="info"><h3>Alien Arena 7.71.3</h3><p>Build 4 · app 942 MB, everything included</p></div>
+          <div class="dl-row"><a class="btn btn-primary btn-sm" href="https://github.com/MannyMor112/recomp-games/releases/download/games-v1/alien-arena-recomp-build4.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg>Download app</a><a class="btn btn-ghost btn-sm" href="#alien-arena-card">Setup &amp; controls</a></div>
+        </div>
+        <div class="dl-item">
+          <div class="info"><h3>The Colonists 1.9.25</h3><p>Port finished · paid game, so there is no public app download</p></div>
+          <div class="dl-row"><a class="btn btn-ghost btn-sm" href="#the-colonists">Status &amp; where to buy</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <section id="serious-sam-2">
     <div class="wrap">
@@ -179,7 +216,7 @@ footer a{color:var(--muted)}
               <span class="pill ok">Device-run on Galaxy S23</span>
               <span class="pill">Build 16</span>
               <span class="pill">Android 10+ · arm64-v8a</span>
-              <span class="pill">APK 42.6 MB + 340 MB data</span>
+              <span class="pill">APK 42.6 MB + 357 MB data</span>
             </div>
             <div class="dl-row">
               <a class="btn btn-primary" href="https://github.com/MannyMor112/recomp-games/releases/download/games-v1/ss2-recomp-build16.apk">
@@ -275,7 +312,37 @@ footer a{color:var(--muted)}
           </div>
         </article>
 
+        <article class="card" id="the-colonists" style="grid-column:1/-1">
+          <div class="card-top">
+            <div class="card-tag">Settlement builder · paid game</div>
+            <h3>The Colonists 1.9.25</h3>
+            <p class="sub">First Unity game of this project, with touch controls made for phones</p>
+            <div class="meta">
+              <span class="pill ok">Device-run on Galaxy S23</span>
+              <span class="pill">Build 8</span>
+              <span class="pill warn">No public download</span>
+            </div>
+            <div class="dl-row">
+              <a class="btn btn-primary" href="https://www.gog.com/en/game/the_colonists" rel="noopener">Buy on GOG</a>
+              <a class="btn btn-ghost" href="https://store.steampowered.com/app/677340/The_Colonists/" rel="noopener">Buy on Steam</a>
+              <a class="btn btn-ghost" href="https://github.com/MannyMor112/arm64-game-port/blob/main/runs/the-colonists/PROJECT_STATE.md" rel="noopener">Port record</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <h4>Why there is no app here</h4>
+            <p>The Android app contains the complete paid game, so sharing it would mean giving away copies. The stores sell the PC versions, not this Android build.</p>
+            <h4>Status</h4>
+            <ul class="plain">
+              <li><strong>Played on a Galaxy S23:</strong> the campaign tutorial, with touch controls. The frame rate has not been measured yet.</li>
+              <li><strong>Touch:</strong> one finger moves the map; two fingers zoom, turn and tilt; tap to select.</li>
+              <li><strong>Not tried by touch yet:</strong> trains and the map editor.</li>
+              <li><strong>For developers:</strong> the <a href="https://github.com/MannyMor112/arm64-game-port/tree/main/kit/unity-mono" rel="noopener">reusable code</a> is public and contains no game files.</li>
+            </ul>
+          </div>
+        </article>
+
       </div>
+      <a class="back" href="#downloads">↑ Back to downloads</a>
     </div>
   </section>
 
@@ -352,6 +419,7 @@ footer a{color:var(--muted)}
           <p class="small">This is a fan recompilation project and is not affiliated with or endorsed by COR Entertainment, LLC.</p>
         </div>
       </div>
+      <p class="legal"><strong>The Colonists</strong> belongs to its developer and publisher. This is an unofficial port, not affiliated with or endorsed by them, and none of the game's files are offered here.</p>
       <div class="legal">
         <p><strong>Takedown / corrections:</strong> if you are a rights holder and would like a build or file removed or a credit corrected, please <a href="https://github.com/MannyMor112/recomp-games/issues" rel="noopener">open an issue</a> and it will be handled promptly.</p>
         <p>Builds and download page by <a href="https://github.com/MannyMor112" rel="noopener">MannyMor112</a>. The recompilation pipeline is documented at <a href="https://mannymor112.github.io/arm64-game-port/" rel="noopener">arm64-game-port</a>. Alien Arena's corresponding source, lifted IR and Play project are published in <a href="https://github.com/MannyMor112/alien-arena-recomp" rel="noopener">MannyMor112/alien-arena-recomp</a> and in the <a href="https://github.com/MannyMor112/recomp-games/releases/tag/games-v1" rel="noopener">source archive</a>; see <a href="alien-arena-licences.html">licences &amp; source offer</a> and <a href="alien-arena-privacy.html">privacy policy</a>.</p>

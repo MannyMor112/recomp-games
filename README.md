@@ -4,8 +4,9 @@ Playable ARM64 Android builds from the x86-to-ARM64 static recompilation experim
 
 - **Serious Sam II** (October 2005 Demo 2) — build 16 APK + required Demo 2 `.gro` files
 - **Alien Arena 7.71.3** — build 4 APK (self-contained with full game data)
+- **The Colonists 1.9.25** — port finished, played on a Galaxy S23; paid game, so [status and store links](https://mannymor112.github.io/recomp-games/#the-colonists) only, no app download
 
-**Download page:** <https://mannymor112.github.io/recomp-games/>
+**Download page:** <https://mannymor112.github.io/recomp-games/#downloads>
 
 **Release assets:** <https://github.com/MannyMor112/recomp-games/releases/tag/games-v1>
 
