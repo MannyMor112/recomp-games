@@ -3,7 +3,7 @@
 Playable Android builds of PC games, ported by static recompilation or, for the Digimon game, by moving it to Unity's own Android player:
 
 - **Serious Sam II** (October 2005 Demo 2) — build 17 APK (automatically downloads and verifies the four Demo 2 `.gro` files in the background on first launch)
-- **Alien Arena 7.71.3** — build 4 APK (self-contained with full game data)
+- **Alien Arena 7.71.3** — build 6 APK (self-contained with full game data)
 - **The Colonists 1.9.25** — build 8 APK (self-contained with the full game data; commercial game)
 - **Project Digimon Rumble Arena Remake v1.17** — build 6 APK (55 MB; downloads 3.2 GB of game data on first start; fan-made game; needs a phone that still runs 32-bit apps)
 
@@ -20,7 +20,7 @@ Playable Android builds of PC games, ported by static recompilation or, for the 
 | `Content_PC_DEMO_FRA.gro` | 18,025,031 B | `ee588caef350ff86f5d274b488439a67cb55ce2de36eed11cbf553d74785d9e3` |
 | `Content_DEU.gro` | 205,576 B | `64aa357baed78d34b0042a36f035896ba0a0766ffdba1c41ca6bf1334dd8f09a` |
 | `Content_ITL.gro` | 194,990 B | `2a4aec31801f05a804866d095f3dc20f2e18c74e09e5987b5383fee4fe886398` |
-| `alien-arena-recomp-build4.apk` | 942,289,136 B | `c7d14448f7802adc99e26e9409ac98ca20d7eb94d890b9ad3961c0e8a12e60ba` |
+| `alien-arena-recomp-build6.apk` | 950,572,530 B | `1fe77134b3126cd291dd5e061f98efcbca29cdb720df94d08fc86a1146ad1cd9` |
 | `colonists-recomp-build8.apk` | 726,070,369 B | `e509445905d5c2cf2d43765ce813c9b001e8b812061ff308531aa333e90f7db2` |
 | `project-digimon-v1.17-android-build6.apk` | 54,728,142 B | `131fe31abaed52e039daa71c3641d4f2d1a888d72628746d96113126ab6b1c7d` |
 
