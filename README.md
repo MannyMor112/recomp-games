@@ -5,12 +5,12 @@ Playable Android builds of PC games, ported by static recompilation or, for the 
 - **Serious Sam II** (October 2005 Demo 2) — build 17 APK (automatically downloads and verifies the four Demo 2 `.gro` files in the background on first launch)
 - **Alien Arena 7.71.3** — build 6 APK (self-contained with full game data)
 - **The Colonists 1.9.25** — not available for download: it is a paid game
-- **TMNT 2: Battle Nexus (2004)** — not available for download: it is a commercial game
+- **TMNT 2: Battle Nexus (2004)** — build 4 APK (13.4 MB; downloads 1.7 GB of game data on first start; unofficial fan port)
 - **Project Digimon Rumble Arena Remake v1.17** — build 6 APK (55 MB; downloads 3.2 GB of game data on first start; fan-made game; needs a phone that still runs 32-bit apps)
 
 **Download page:** <https://mannymor112.github.io/recomp-games/#downloads>
 
-**Release assets:** [`games-v1`](https://github.com/MannyMor112/recomp-games/releases/tag/games-v1) and [`digimon-v1.17-build1`](https://github.com/MannyMor112/recomp-games/releases/tag/digimon-v1.17-build1)
+**Release assets:** [`games-v1`](https://github.com/MannyMor112/recomp-games/releases/tag/games-v1), [`tmnt2-build4`](https://github.com/MannyMor112/recomp-games/releases/tag/tmnt2-build4) and [`digimon-v1.17-build1`](https://github.com/MannyMor112/recomp-games/releases/tag/digimon-v1.17-build1)
 
 ## Files
 
@@ -23,6 +23,8 @@ Playable Android builds of PC games, ported by static recompilation or, for the 
 | `Content_ITL.gro` | 194,990 B | `2a4aec31801f05a804866d095f3dc20f2e18c74e09e5987b5383fee4fe886398` |
 | `alien-arena-recomp-build6.apk` | 950,572,530 B | `1fe77134b3126cd291dd5e061f98efcbca29cdb720df94d08fc86a1146ad1cd9` |
 | `project-digimon-v1.17-android-build6.apk` | 54,728,142 B | `131fe31abaed52e039daa71c3641d4f2d1a888d72628746d96113126ab6b1c7d` |
+| `tmnt2-recomp-build4.apk` | 13,447,870 B | `eafb403e1f1b69e14d8ffcf827ca7063b34f141b1c9eea5ba32964a3a801258f` |
+| `tmnt2-gamedata.zip` | 1,712,512,429 B | `1f9f2cd2603153b52e809012068fc220b237c0073c8f978d3ae68419bdde6c20` |
 
 Requirements: ARM64 Android 10+ (arm64-v8a), sideloaded debug-signed APKs. The Digimon build is `armeabi-v7a` (Android 7+, 32-bit app support).
 
@@ -31,6 +33,6 @@ Requirements: ARM64 Android 10+ (arm64-v8a), sideloaded debug-signed APKs. The D
 - **Serious Sam II** © Croteam / 2K Games. October 2005 Demo 2 was published as a free public demo. Fan recompilation; not affiliated with or endorsed by Croteam or 2K Games.
 - **Alien Arena 7.71.3**: engine GPL-2.0-or-later; game data © COR Entertainment, LLC, redistributed as a whole under the `alien-arena-data` licence for use with Alien Arena. Includes data and fonts from Debian packages `alien-arena`, `alien-arena-data`, `fonts-freefont-ttf`, and `fonts-aenigma`. Fan recompilation; not affiliated with or endorsed by COR Entertainment.
 - **The Colonists 1.9.25**: belongs to its developer and publisher. It is a paid game, so the Android build is not offered for download. Unofficial fan port, not affiliated with or endorsed by them.
-- **TMNT 2: Battle Nexus**: published by Konami; Teenage Mutant Ninja Turtles belongs to its rights holders. It is a commercial game, so neither the Android build nor the game data is offered for download. Unofficial fan port, not affiliated with or endorsed by them.
+- **TMNT 2: Battle Nexus**: published by Konami; Teenage Mutant Ninja Turtles belongs to its rights holders. This unofficial fan port publishes the Android build and game data for free; not affiliated with or endorsed by them. Rights holders can ask for removal through the issues page.
 - **Project Digimon Rumble Arena Remake v1.17**: fan-made PC game by Draco74. Digimon and Digimon Rumble Arena belong to their rights holders, including Bandai. Unofficial build, not affiliated with or endorsed by any of them.
 - Rights holders: please open an issue if you want a build removed or a credit corrected.
