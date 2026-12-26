@@ -1,0 +1,68 @@
+{
+  "id": "alien-arena",
+  "packageName": "io.github.mannymor112.alienarena",
+  "name": "Alien Arena",
+  "summary": "Fast sci-fi arena shooter. Practice offline against bots, with touch controls made for phones.",
+  "description": "Alien Arena is a classic fast-paced arena shooter for the PC. This version runs the original game code natively on ARM64 phones; it is not an emulator.\n\nPlay offline against bots in the game's own maps and modes, with its full set of weapons and pickups.\n\nThe left side of the screen moves, the right side looks around, and there are buttons for fire, jump, duck and weapons. Menu size, look speed and resolution can be changed before you start.\n\nThe first start copies the game data and takes a while: wait for “Ready. Tap Play.” Online multiplayer is not supported.",
+  "developer": "COR Entertainment, LLC",
+  "porter": "MannyMor112 (unofficial)",
+  "category": "Shooter",
+  "icon": "alien-arena-icon.webp",
+  "banner": "alien-arena-banner.webp",
+  "screenshots": [
+    {
+      "file": "alien-arena-1.webp",
+      "description": "Ruins with a statue and stairs in Alien Arena"
+    },
+    {
+      "file": "alien-arena-2.webp",
+      "description": "A large machine hall in Alien Arena"
+    },
+    {
+      "file": "alien-arena-3.webp",
+      "description": "A round glowing window in Alien Arena"
+    }
+  ],
+  "licences": [
+    {
+      "what": "Game code and Android version",
+      "id": "GPL-2.0-or-later",
+      "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html"
+    },
+    {
+      "what": "Game data",
+      "id": "Alien Arena data licence (shared only as a whole, for Alien Arena)",
+      "url": "https://mannymor112.github.io/recomp-games/alien-arena-licences.html"
+    }
+  ],
+  "sourceUrl": "https://github.com/MannyMor112/recomp-games/releases/download/games-v1/aa-source-build6.tar.gz",
+  "licencesUrl": "https://mannymor112.github.io/recomp-games/alien-arena-licences.html",
+  "privacyUrl": "https://mannymor112.github.io/recomp-games/alien-arena-privacy.html",
+  "credits": "Alien Arena and its content © COR Entertainment, LLC. Engine © id Software, Inc. and COR Entertainment, LLC. Unofficial fan recompilation, not affiliated with or endorsed by COR Entertainment.",
+  "rights": {
+    "redistribution": "licence",
+    "evidence": "Code: GPL-2.0-or-later, source archive aa-source-build6.tar.gz. Data: Debian copyright file of alien-arena-data 7.71.3+ds-1 permits distribution as a whole for use with Alien Arena; the APK holds all 4,904 files. Full text on alien-arena-licences.html.",
+    "checked": "2026-12-26"
+  },
+  "signers": [
+    "7085dc8064e558e72c18379f74572074e4641ad5c92fe39196b32874e2512fa4"
+  ],
+  "release": {
+    "versionCode": 6,
+    "versionName": "7.71.3-build6",
+    "date": "2026-12-23",
+    "minSdk": 29,
+    "abis": [
+      "arm64-v8a"
+    ],
+    "files": [
+      {
+        "url": "https://github.com/MannyMor112/recomp-games/releases/download/games-v1/alien-arena-recomp-build6.apk",
+        "size": 950572530
+      }
+    ],
+    "sha256": "1fe77134b3126cd291dd5e061f98efcbca29cdb720df94d08fc86a1146ad1cd9",
+    "changelog": "First version in this store. Practice matches against bots, sound and touch controls.",
+    "extraBytes": 1900000000
+  }
+}
