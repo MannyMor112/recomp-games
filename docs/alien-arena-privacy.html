@@ -166,23 +166,34 @@ footer a{color:var(--muted)}
 <a class="back" href="index.html">← Recompiled Games</a>
 <div class="kicker">Alien Arena · Legal</div>
 <h1>Privacy Policy</h1>
-<p class="small"><strong>Effective date:</strong> 26 December 2026 · <strong>App:</strong> Alien Arena Mobile (package <code>alien.arena</code>; also the build 6 download, <code>io.github.mannymor112.alienarena</code>) · <strong>Developer:</strong> MannyMor112</p>
+<p class="small"><strong>Effective date:</strong> 26 December 2026 · <strong>App:</strong> Alien Arena Mobile (package <code>alien.arena</code>; also the download from this site, <code>io.github.mannymor112.alienarena</code>) · <strong>Developer:</strong> MannyMor112</p>
 
 <h2>Summary</h2>
-<p>Alien Arena Mobile is an offline game played against bots. <strong>The developer does not collect, share or sell any personal data.</strong> There are no accounts, ads, analytics, trackers or in-app purchases, and the developer runs no servers for the app.</p>
+<p>Alien Arena Mobile is an offline game played against bots. There are no accounts, ads, analytics, trackers or in-app purchases, and no data is sold. <strong>From build 8, the app can send crash reports, but only if you agree.</strong> Nothing else is sent to the developer. Build 7 and older send nothing.</p>
+
+<h2>Crash reports (only if you agree)</h2>
+<p>Build 8 and newer ask once whether to send crash reports. Nothing is sent before you answer, or if you choose “Do not send”. If you agree, a report is sent after the game crashes. It contains:</p>
+<ul>
+  <li>the game's log, which can include your player name and chat text;</li>
+  <li>technical details of the crash;</li>
+  <li>the phone model, the Android version and the app version.</li>
+</ul>
+<p>The app removes e-mail addresses, IP addresses and passwords it recognises. This is automatic and may miss some.</p>
+<p><strong>Reports are public:</strong> each one is published as an issue on <a href="https://github.com/MannyMor112/recomp-games/issues" rel="noopener">GitHub</a>, where anyone can read it. They are used to find and fix crashes. They travel over an encrypted connection through a relay that the developer runs on Cloudflare; it sees your IP address, uses it to limit abuse and does not publish it. Cloudflare and GitHub handle this data under their own privacy policies.</p>
+<p>To stop, tap <strong>Crash reports</strong> on the start screen; reports that were not sent yet are deleted. Published reports stay until they are deleted. To have one removed, contact the developer as described below.</p>
 
 <h2>Data stored on your device</h2>
 <p>The app keeps the following in its private storage on your device:</p>
 <ul>
   <li>the game files;</li>
   <li>your settings, including the player name you choose;</li>
-  <li>a diagnostic log. It is not sent to the developer automatically; it leaves your device only if you choose to share it.</li>
+  <li>a diagnostic log. It leaves your device only in a crash report you agreed to, or if you choose to share it.</li>
 </ul>
 <p>To delete this data, clear the app's data in Android settings or uninstall the app.</p>
 
 <h2>Internet permission</h2>
-<p>The original game engine includes network features, so the app declares the <code>INTERNET</code> permission. Playing against bots does not need a connection.</p>
-<p>The engine also contains the original game's chat (IRC) and server-list features. If you have changed the default player name, the engine may try to connect to the original community chat server, whose address did not resolve when this policy was written. If you connect to a chat or game server, that server is run by a third party and would receive your player name, IP address and anything you send. You can turn the chat connection off in the game's IRC options. The developer receives none of this data.</p>
+<p>The original game engine includes network features, so the app declares the <code>INTERNET</code> permission. Playing against bots does not need a connection. Crash reports, if you agreed to them, use it too.</p>
+<p>The engine also contains the original game's chat (IRC) and server-list features. If you have changed the default player name, the engine may try to connect to the original community chat server, whose address did not resolve when this policy was written. If you connect to a chat or game server, that server is run by a third party and would receive your player name, IP address and anything you send. You can turn the chat connection off in the game's IRC options. The developer receives none of this data, except for chat text in the log of a crash report you agreed to.</p>
 
 <h2>Google Play</h2>
 <p>Google may process information about downloads and app performance, such as crash statistics, under the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>. The developer may see this in summary form in Google Play Console.</p>
