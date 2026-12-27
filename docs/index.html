@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Recompiled Games — Serious Sam II, Alien Arena, The Colonists, Far Cry, TMNT 2 &amp; Digimon Rumble Arena Remake for Android</title>
-<meta name="description" content="Playable Android builds of Serious Sam II (2005 Demo 2), Alien Arena 7.71.3, TMNT 2: Battle Nexus (2004) and Project Digimon Rumble Arena Remake v1.17, ported from their PC versions. The Colonists and Far Cry are paid games and are not available for download.">
+<meta name="description" content="Playable Android builds of Serious Sam II (2005 Demo 2), Alien Arena 7.71.3, TMNT 2: Battle Nexus (2004) and Project Digimon Rumble Arena Remake v1.17, ported from their PC versions. Far Cry needs your own GOG copy; The Colonists is a paid game and is not available for download.">
 <meta property="og:title" content="Recompiled Games — Serious Sam II, Alien Arena, The Colonists, Far Cry, TMNT 2 &amp; Digimon Rumble Arena Remake for Android">
-<meta property="og:description" content="Playable Android builds of Serious Sam II (2005 Demo 2), Alien Arena 7.71.3, TMNT 2: Battle Nexus (2004) and Project Digimon Rumble Arena Remake v1.17, ported from their PC versions.">
+<meta property="og:description" content="Playable Android builds of Serious Sam II (2005 Demo 2), Alien Arena 7.71.3, Far Cry (2004), TMNT 2: Battle Nexus (2004) and Project Digimon Rumble Arena Remake v1.17, ported from their PC versions.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mannymor112.github.io/recomp-games/">
 <meta name="theme-color" content="#0b1012">
@@ -177,7 +177,7 @@ footer a{color:var(--muted)}
     <div class="wrap">
       <div class="eyebrow"><span class="dot"></span> x86 → ARM64 static recompilation · Android builds</div>
       <h1>Classic x86 games, <span class="grad">recompiled for ARM64 Android</span>.</h1>
-      <p class="lede">Download playable Android builds of <strong>Serious Sam II</strong> (October 2005 Demo 2), <strong>Alien Arena 7.71.3</strong>, <strong>TMNT 2: Battle Nexus</strong> (2004) and <strong>Project Digimon Rumble Arena Remake v1.17</strong>. The first three were lifted from x86 to ARM64 instructions; the fourth runs its own game code on Unity's Android player. None of them uses an emulator. <strong>The Colonists 1.9.25</strong> and <strong>Far Cry</strong> (2004) were ported too, but they are paid games, so their downloads are not available.</p>
+      <p class="lede">Download playable Android builds of <strong>Serious Sam II</strong> (October 2005 Demo 2), <strong>Alien Arena 7.71.3</strong>, <strong>TMNT 2: Battle Nexus</strong> (2004) and <strong>Project Digimon Rumble Arena Remake v1.17</strong>. The first three were lifted from x86 to ARM64 instructions; the fourth runs its own game code on Unity's Android player. None of them uses an emulator. <strong>Far Cry</strong> (2004) is available too, but it is a paid game: the app needs your own copy on GOG and downloads the game files after you sign in. <strong>The Colonists 1.9.25</strong> was ported as well, but it is a paid game, so its download is not available.</p>
       <p><a class="btn btn-primary" href="#downloads"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg>Go to downloads</a></p>
       <p class="hero-note"><strong>Requirements:</strong> an ARM64 (arm64-v8a) phone or tablet running Android 10 or newer. Digimon Rumble Arena also needs a phone that still runs 32-bit apps. These are unsigned debug APKs for sideloading; you will need to allow installing from your browser or file manager. <strong>No Play Store, no account, no ads.</strong></p>
     </div>
@@ -204,8 +204,8 @@ footer a{color:var(--muted)}
           <div class="dl-row"><a class="btn btn-ghost btn-sm" href="#the-colonists">Details &amp; where to buy</a></div>
         </div>
         <div class="dl-item">
-          <div class="info"><h3>Far Cry (2004)</h3><p>Download not available: this is a paid game</p></div>
-          <div class="dl-row"><a class="btn btn-ghost btn-sm" href="#far-cry">Details &amp; where to buy</a></div>
+          <div class="info"><h3>Far Cry (2004)</h3><p>App 0.5 · 34 MB (needs your own GOG copy; downloads 2.6 GB of game data on first start)</p></div>
+          <div class="dl-row"><a class="btn btn-primary btn-sm" href="https://github.com/MannyMor112/recomp-games/releases/download/far-cry-v5/far-cry-5.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg>Download app</a><a class="btn btn-ghost btn-sm" href="#far-cry">Setup &amp; controls</a></div>
         </div>
         <div class="dl-item">
           <div class="info"><h3>TMNT 2: Battle Nexus</h3><p>2004 · build 4 · app 13.4 MB, downloads 1.7 GB of game data on first start</p></div>
@@ -224,7 +224,7 @@ footer a{color:var(--muted)}
       <div class="sec-head">
         <div class="kicker">Store app</div>
         <h2>Get games and updates in one app</h2>
-        <p>The Recompiled Games store installs the ported games and keeps them up to date. Alien Arena is the first game in it. The other games on this page are not in the store.</p>
+        <p>The Recompiled Games store installs the ported games and keeps them up to date. Alien Arena and Far Cry are in it. The other games on this page are not in the store.</p>
       </div>
       <div class="dl-list">
         <div class="dl-item">
@@ -397,16 +397,26 @@ footer a{color:var(--muted)}
               <span class="pill ok">Device-run on Galaxy S23</span>
               <span class="pill">App 0.5</span>
               <span class="pill">Android 10+ · arm64-v8a</span>
-              <span class="pill">Download not available</span>
+              <span class="pill">APK 34 MB + 2.6 GB download</span>
             </div>
             <div class="dl-row">
+              <a class="btn btn-primary" href="https://github.com/MannyMor112/recomp-games/releases/download/far-cry-v5/far-cry-5.apk">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg>
+                Download APK (app 0.5)
+              </a>
               <a class="btn btn-ghost" href="https://www.gog.com/en/game/far_cry" rel="noopener">Buy on GOG</a>
               <a class="btn btn-ghost" href="https://github.com/MannyMor112/arm64-game-port/blob/main/runs/far-cry-1/PROJECT_STATE.md" rel="noopener">Port record</a>
             </div>
           </div>
           <div class="card-body">
+            <h4>Install</h4>
+            <ol class="steps">
+              <li>Install the APK (allow installation from unknown apps when prompted).</li>
+              <li>Open the app on Wi-Fi with at least 3 GB free. Sign in to the GOG account that owns Far Cry; it downloads about 2.6 GB of the game's files and checks them.</li>
+              <li>To update, install the new APK over the old one. Do not uninstall first, or the game data has to be downloaded again.</li>
+            </ol>
             <h4>About this build</h4>
-            <p><strong>Far Cry is a paid game, so the Android build is not available for download here.</strong> The app fetches the game's files with the player's own GOG sign-in, but the app itself contains the game's program, translated for ARM64. You can buy the PC version on GOG. The notes below describe the port as a technical project; it is unofficial and not affiliated with the developers.</p>
+            <p><strong>Far Cry is a paid game, and the app needs your own copy on GOG.</strong> The app is free; it signs in to your GOG account on first start and downloads the game's files. The APK itself contains the game's program, translated for ARM64, but no game data. You can buy the PC version on GOG. The notes below describe the port as a technical project; it is unofficial and not affiliated with the developers.</p>
             <h4>Status</h4>
             <ul class="plain">
               <li><strong>Played on a Galaxy S23:</strong> the owner reports app 0.5 works great. A log of app 0.2 shows 52–60 FPS at 2344×1080; the frame rate of 0.5 was not logged.</li>
@@ -593,7 +603,7 @@ footer a{color:var(--muted)}
         </div>
       </div>
       <p class="legal"><strong>The Colonists</strong> belongs to its developer and publisher. It is a paid game, so the Android build is not offered for download. The port is an unofficial fan project, not affiliated with or endorsed by them.</p>
-      <p class="legal"><strong>Far Cry</strong> was developed by Crytek and published by Ubisoft, and belongs to its rights holders. It is a paid game, so the Android build is not offered for download. The port is an unofficial fan project, not affiliated with or endorsed by them.</p>
+      <p class="legal"><strong>Far Cry</strong> was developed by Crytek and published by Ubisoft, and belongs to its rights holders. This unofficial fan port publishes the Android app for free; the game files are downloaded with the player's own GOG account, so the game still has to be bought. The port is an unofficial fan project, not affiliated with or endorsed by them.</p>
       <p class="legal"><strong>TMNT 2: Battle Nexus</strong> was published by Konami. Teenage Mutant Ninja Turtles belongs to its rights holders. This is an unofficial fan port; the Android build and the game data are published for free as a fan project, not affiliated with or endorsed by them. Rights holders can ask for removal through the issues link below.</p>
       <p class="legal"><strong>Project Digimon Rumble Arena Remake v1.17</strong> is a fan-made PC game by Draco74. Digimon and Digimon Rumble Arena belong to their rights holders, including Bandai. This Android build is unofficial and not affiliated with or endorsed by any of them. The app downloads the game's own files, converted for phones.</p>
       <div class="legal">

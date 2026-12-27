@@ -1,0 +1,67 @@
+{
+  "id": "far-cry",
+  "packageName": "org.recomp.farcry",
+  "name": "Far Cry",
+  "summary": "The 2004 island shooter, ported to Android with touch controls. Runs on your own GOG copy: sign in on first start and it downloads the game files.",
+  "description": "Far Cry is Crytek's open-island first-person shooter from 2004. This version runs the original game code natively on ARM64 phones; it is not an emulator.\n\nThe app contains the port and the game's translated program, but no game data. On first start you sign in to the GOG account that owns Far Cry; the app then downloads about 2.6 GB of the game's own files. You need your own copy of Far Cry on GOG to play.\n\nThe left side of the screen moves, the right side looks around, and buttons cover fire, aim, use, crouch, jump, reload, weapons, grenades and the flashlight and binoculars. Menus are enlarged for phones, and a Continue button loads your newest save. A movie or loading screen fills the screen.\n\nFar Cry 0.5 was played on a Galaxy S23. The frame rate of 0.5 has not been logged; app 0.2 ran at 52-60 FPS.",
+  "developer": "Crytek (published by Ubisoft)",
+  "porter": "MannyMor112 (unofficial fan port)",
+  "category": "Shooter",
+  "icon": "far-cry-icon.webp",
+  "banner": "far-cry-banner.webp",
+  "screenshots": [
+    {
+      "file": "far-cry-1.webp",
+      "description": "On the beach in Far Cry, with touch controls on the screen"
+    },
+    {
+      "file": "far-cry-2.webp",
+      "description": "The main menu of Far Cry on a phone"
+    },
+    {
+      "file": "far-cry-3.webp",
+      "description": "Walking a cliff path above the sea in Far Cry"
+    }
+  ],
+  "licences": [
+    {
+      "what": "Android port",
+      "id": "Own work (unofficial fan port)"
+    },
+    {
+      "what": "Far Cry game and data",
+      "id": "Paid PC game; player's own GOG copy required",
+      "url": "https://www.gog.com/en/game/far_cry"
+    }
+  ],
+  "licencesUrl": "https://mannymor112.github.io/recomp-games/#far-cry",
+  "privacyUrl": "",
+  "credits": "Far Cry was developed by Crytek and published by Ubisoft; it belongs to its rights holders. Unofficial fan port, not affiliated with or endorsed by them. Rights holders can ask for removal through the issues page.",
+  "notice": "Needs your own Far Cry on GOG: the app asks you to sign in to GOG on first start and downloads about 2.6 GB of game files. No game data is in the app.",
+  "rights": {
+    "redistribution": "permission",
+    "evidence": "Android port code: the owner's own work, published at the owner's request. Far Cry's translated program in the APK: unofficial fan port published on the owner's written decision of 2026-12-27 that the game cannot be played without buying it. The game data (about 2.6 GB) is not in the APK; the player fetches it with their own GOG sign-in. Rights holders can ask for removal through the issues page.",
+    "checked": "2026-12-27"
+  },
+  "signers": [
+    "7f4010e75cde3f7f6fad2f67b9eafe0c4f6e0e45185381f71006fb3089696a55"
+  ],
+  "release": {
+    "versionCode": 5,
+    "versionName": "0.5",
+    "date": "2026-12-27",
+    "minSdk": 29,
+    "abis": [
+      "arm64-v8a"
+    ],
+    "files": [
+      {
+        "url": "https://github.com/MannyMor112/recomp-games/releases/download/far-cry-v5/far-cry-5.apk",
+        "size": 33993498
+      }
+    ],
+    "sha256": "6978b45b8794b5ef096902526183f27802e12f7f33c8276f6e8182ad25e4a426",
+    "changelog": "First version in this store. Touch controls, phone-sized menus, faster loading; sign in to your GOG account on first start to download the game files.",
+    "extraBytes": 2780636557
+  }
+}
