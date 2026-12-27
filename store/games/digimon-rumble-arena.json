@@ -1,0 +1,67 @@
+{
+  "id": "digimon-rumble-arena",
+  "packageName": "com.draco74.projectdigimon",
+  "name": "Digimon Rumble Arena Remake",
+  "summary": "Fan-made 3D arena fighter, rebuilt for Android with touch controls. Downloads 3.2 GB of game data on first start. Needs 32-bit app support.",
+  "description": "Project Digimon Rumble Arena Remake v1.17 is a fan-made 3D arena fighter for PC by Draco74, now on Android with touch controls. It runs on Unity's own Android player (32-bit), so the phone must still support 32-bit apps.\n\nThe app is about 55 MB and downloads about 3.2 GB of game data on first start. The download resumes where it stopped and every file is checked. Keep the app installed while it downloads.\n\nIn menus the arrows are on the left, with OK to confirm and BACK to go back. In a fight the left side moves, and buttons on the right cover weak and strong attacks, special, evolve, grab, guard, jump, start and back. The game fills a wide phone screen.\n\nBuild 6 was played on a Galaxy S23: the owner played menus and fights. The frame rate has not been measured, and not every stage or a long session has been tried yet.",
+  "developer": "Draco74 (fan-made game)",
+  "porter": "MannyMor112 (unofficial build)",
+  "category": "Fighting",
+  "icon": "digimon-rumble-arena-icon.webp",
+  "banner": "digimon-rumble-arena-banner.webp",
+  "screenshots": [
+    {
+      "file": "digimon-rumble-arena-1.webp",
+      "description": "Main menu of Digimon Rumble Arena Remake with touch controls"
+    },
+    {
+      "file": "digimon-rumble-arena-2.webp",
+      "description": "Choosing a fighter from the roster in Digimon Rumble Arena Remake"
+    },
+    {
+      "file": "digimon-rumble-arena-3.webp",
+      "description": "A fight in progress in Digimon Rumble Arena Remake"
+    }
+  ],
+  "licences": [
+    {
+      "what": "Android build",
+      "id": "Own work (unofficial fan build)"
+    },
+    {
+      "what": "Project Digimon Rumble Arena Remake v1.17",
+      "id": "Fan-made PC game by Draco74; converted for Android and published free",
+      "url": "https://mannymor112.github.io/recomp-games/#digimon-rumble-arena"
+    }
+  ],
+  "licencesUrl": "https://mannymor112.github.io/recomp-games/#digimon-rumble-arena",
+  "privacyUrl": "",
+  "credits": "Project Digimon Rumble Arena Remake v1.17 is a fan-made PC game by Draco74. Digimon and Digimon Rumble Arena belong to their rights holders, including Bandai. This Android build is unofficial and not affiliated with or endorsed by any of them. The app downloads the game's own files, converted for phones.",
+  "notice": "Needs a phone that still runs 32-bit apps. Downloads about 3.2 GB of game data on first start; use Wi-Fi and keep 4 GB free.",
+  "rights": {
+    "redistribution": "permission",
+    "evidence": "Android build: the owner's own work. Game code and data: Draco74's fan-made Project Digimon Rumble Arena Remake v1.17, converted to Unity's Android player and already published free as an unofficial fan build; the owner decided on 2026-12-27 to offer it free in the store as well. Digimon and Digimon Rumble Arena belong to their rights holders, including Bandai, who can ask for removal through the issues page.",
+    "checked": "2026-12-27"
+  },
+  "signers": [
+    "27eef8423ccba27e0b69da7cf19f8c6be709426bb78e6b92ab69fe0f034f26f0"
+  ],
+  "release": {
+    "versionCode": 122,
+    "versionName": "1.17-android-b6",
+    "date": "2026-12-27",
+    "minSdk": 24,
+    "abis": [
+      "armeabi-v7a"
+    ],
+    "files": [
+      {
+        "url": "https://github.com/MannyMor112/recomp-games/releases/download/digimon-v1.17-build1/project-digimon-v1.17-android-build6.apk",
+        "size": 54728142
+      }
+    ],
+    "sha256": "131fe31abaed52e039daa71c3641d4f2d1a888d72628746d96113126ab6b1c7d",
+    "changelog": "First version in this store. Touch controls, menus and fights; downloads 3.2 GB of game data in the app on first start.",
+    "extraBytes": 3234336389
+  }
+}

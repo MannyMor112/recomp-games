@@ -11,7 +11,7 @@ Playable Android builds of PC games, ported by static recompilation or, for the 
 
 **Download page:** <https://mannymor112.github.io/recomp-games/#downloads>
 
-**Store app:** [version 1.0.0](https://github.com/MannyMor112/recomp-games/releases/download/store-v1/store-1.apk) installs the games in its list and keeps them up to date; Alien Arena and Far Cry are in it. Source: [`arm64-game-port/store`](https://github.com/MannyMor112/arm64-game-port/tree/main/store). `store/` and `docs/store/` hold the game list.
+**Store app:** [version 1.0.0](https://github.com/MannyMor112/recomp-games/releases/download/store-v1/store-1.apk) installs the games in its list and keeps them up to date; Alien Arena, Far Cry, TMNT 2 and Digimon are in it. Source: [`arm64-game-port/store`](https://github.com/MannyMor112/arm64-game-port/tree/main/store). `store/` and `docs/store/` hold the game list.
 
 **Release assets:** [`games-v1`](https://github.com/MannyMor112/recomp-games/releases/tag/games-v1), [`tmnt2-build4`](https://github.com/MannyMor112/recomp-games/releases/tag/tmnt2-build4), [`digimon-v1.17-build1`](https://github.com/MannyMor112/recomp-games/releases/tag/digimon-v1.17-build1) and [`far-cry-v5`](https://github.com/MannyMor112/recomp-games/releases/tag/far-cry-v5)
 

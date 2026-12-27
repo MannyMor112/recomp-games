@@ -1,0 +1,67 @@
+{
+  "id": "tmnt-2",
+  "packageName": "org.recomp.tmnt2",
+  "name": "TMNT 2: Battle Nexus",
+  "summary": "The 2004 beat 'em up, ported to Android with touch controls. Downloads 1.7 GB of game data on first start.",
+  "description": "TMNT 2: Battle Nexus is Konami's side-scrolling beat 'em up from 2004. This version runs the original Windows game code natively on ARM64 phones; it is not an emulator.\n\nThe app is small and downloads about 1.7 GB of game data on first start. The download resumes where it stopped and every file is checked. Keep the app installed while it downloads.\n\nThe left side of the screen moves, and buttons on the right cover weak and strong attacks, jump, star, dash, guard, swap, start, pause, camera and the log. Up to four gamepads also work. The game fills a wide phone screen instead of stretching, while movies and the world map keep their 4:3 shape.\n\nBuild 4 has the game code of build 3, which the owner reports runs very well on a Galaxy S23 with the flicker gone. The frame rate of build 3/4 has not been logged yet. Later stages, bosses and three or four players in a stage are not tested.",
+  "developer": "Konami",
+  "porter": "MannyMor112 (unofficial fan port)",
+  "category": "Beat 'em up",
+  "icon": "tmnt-2-icon.webp",
+  "banner": "tmnt-2-banner.webp",
+  "screenshots": [
+    {
+      "file": "tmnt-2-1.webp",
+      "description": "The title screen of TMNT 2: Battle Nexus"
+    },
+    {
+      "file": "tmnt-2-2.webp",
+      "description": "Fighting in a sewer stage in TMNT 2"
+    },
+    {
+      "file": "tmnt-2-3.webp",
+      "description": "Character select for four players in TMNT 2"
+    }
+  ],
+  "licences": [
+    {
+      "what": "Android port",
+      "id": "Own work (unofficial fan port)"
+    },
+    {
+      "what": "TMNT 2 game code and data",
+      "id": "Unofficial fan port published free; rights belong to their holders",
+      "url": "https://mannymor112.github.io/recomp-games/#tmnt-2"
+    }
+  ],
+  "licencesUrl": "https://mannymor112.github.io/recomp-games/#tmnt-2",
+  "privacyUrl": "",
+  "credits": "TMNT 2: Battle Nexus was published by Konami. Teenage Mutant Ninja Turtles belongs to its rights holders. This is an unofficial fan port; the Android build and the game data are published for free as a fan project, not affiliated with or endorsed by them. Rights holders can ask for removal through the issues page.",
+  "notice": "Downloads about 1.7 GB of game data on first start. Use Wi-Fi and keep 4 GB free.",
+  "rights": {
+    "redistribution": "permission",
+    "evidence": "Android port code: the owner's own work, published at the owner's request. TMNT 2 game code and data: unofficial fan port of Konami's game, already published free. The owner decided on 2026-12-27 to offer it free in the store as well; rights holders can ask for removal through the issues page.",
+    "checked": "2026-12-27"
+  },
+  "signers": [
+    "7f4010e75cde3f7f6fad2f67b9eafe0c4f6e0e45185381f71006fb3089696a55"
+  ],
+  "release": {
+    "versionCode": 4,
+    "versionName": "0.4",
+    "date": "2026-12-27",
+    "minSdk": 29,
+    "abis": [
+      "arm64-v8a"
+    ],
+    "files": [
+      {
+        "url": "https://github.com/MannyMor112/recomp-games/releases/download/tmnt2-build4/tmnt2-recomp-build4.apk",
+        "size": 13447870
+      }
+    ],
+    "sha256": "eafb403e1f1b69e14d8ffcf827ca7063b34f141b1c9eea5ba32964a3a801258f",
+    "changelog": "First version in this store. Touch controls, widescreen display; downloads 1.7 GB of game data in the app on first start.",
+    "extraBytes": 1712512429
+  }
+}
