@@ -11,6 +11,8 @@ Playable Android builds of PC games, ported by static recompilation or, for the 
 
 **Download page:** <https://mannymor112.github.io/recomp-games/#downloads>
 
+**Store app:** [version 1.0.0](https://github.com/MannyMor112/recomp-games/releases/download/store-v1/store-1.apk) installs the games in its list and keeps them up to date; Alien Arena is the first one. Source: [`arm64-game-port/store`](https://github.com/MannyMor112/arm64-game-port/tree/main/store). `store/` and `docs/store/` hold its game list.
+
 **Release assets:** [`games-v1`](https://github.com/MannyMor112/recomp-games/releases/tag/games-v1), [`tmnt2-build4`](https://github.com/MannyMor112/recomp-games/releases/tag/tmnt2-build4) and [`digimon-v1.17-build1`](https://github.com/MannyMor112/recomp-games/releases/tag/digimon-v1.17-build1)
 
 ## Files
@@ -22,6 +24,7 @@ Playable Android builds of PC games, ported by static recompilation or, for the 
 | `Content_PC_DEMO_FRA.gro` | 18,025,031 B | `ee588caef350ff86f5d274b488439a67cb55ce2de36eed11cbf553d74785d9e3` |
 | `Content_DEU.gro` | 205,576 B | `64aa357baed78d34b0042a36f035896ba0a0766ffdba1c41ca6bf1334dd8f09a` |
 | `Content_ITL.gro` | 194,990 B | `2a4aec31801f05a804866d095f3dc20f2e18c74e09e5987b5383fee4fe886398` |
+| `store-1.apk` | 2,934,955 B | `054727189a771e216087030bfda0991a9077a2c7f0532a0afd4e441d89d1887d` |
 | `alien-arena-recomp-build6.apk` | 950,572,530 B | `1fe77134b3126cd291dd5e061f98efcbca29cdb720df94d08fc86a1146ad1cd9` |
 | `project-digimon-v1.17-android-build6.apk` | 54,728,142 B | `131fe31abaed52e039daa71c3641d4f2d1a888d72628746d96113126ab6b1c7d` |
 | `tmnt2-recomp-build4.apk` | 13,447,870 B | `eafb403e1f1b69e14d8ffcf827ca7063b34f141b1c9eea5ba32964a3a801258f` |

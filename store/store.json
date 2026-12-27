@@ -1,0 +1,30 @@
+{
+  "id": "store",
+  "packageName": "io.github.mannymor112.store",
+  "name": "Recompiled Games",
+  "summary": "Installs the ported games and keeps them up to date.",
+  "signers": [
+    "2c9ccac40a83d9c83c95b1006f02458801179206908d300c0d102259c99b8845"
+  ],
+  "release": {
+    "versionCode": 1,
+    "versionName": "1.0.0",
+    "date": "2026-12-27",
+    "minSdk": 29,
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "files": [
+      {
+        "url": "https://github.com/MannyMor112/recomp-games/releases/download/store-v1/store-1.apk",
+        "size": 2934955
+      }
+    ],
+    "sha256": "054727189a771e216087030bfda0991a9077a2c7f0532a0afd4e441d89d1887d",
+    "changelog": "First public version: install games, resume interrupted downloads and get updates automatically.",
+    "extraBytes": 0
+  }
+}
